@@ -1,0 +1,3075 @@
+@charset "utf-8";
+/* これが、コメント欄。*/
+
+/* すべてのページに適用される設定 */
+
+* {
+    max-width: 1080px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* ボックス確認用 */
+body * {
+    outline: 1px solid red;
+}
+
+.background {
+    width: 100vw;
+    height: 100vh;
+    max-width: none;
+    /* max-height: none; */
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1000;
+    object-fit: cover;
+    background-size: cover;
+}
+
+.background img {
+    width: 100vw;
+    height: 100vh;
+    max-width: none;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+/* body ::before{
+    background-image: url('/images/background.jpg');
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1000;
+} */
+
+/*アニメーション*/
+@keyframes topslide {
+    0% {
+        transform: scale(1, 1);
+        /*縮尺を左右が1倍　上下を1倍にする (線が見えるようにする)*/
+    }
+
+    100% {
+        transform: scale(0, 1);
+        /*縮尺を左右が0倍　上下を1倍にする (線が見えるようにする)*/
+    }
+}
+
+
+/* すべてのページに適用　-　ヘッダー */
+
+header {
+    display: flex;
+    height: 60px;
+    width: 100vw;
+    background-color: #333333;
+    position: fixed;
+    z-index: 90;
+}
+
+.header-box {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.logo {
+    width: 320px;
+    height: auto;
+    margin: 0 auto 0 30px;
+    justify-content: center;
+    /* 横方向の中央寄せ */
+    align-items: center;
+    /* 縦方向の中央寄せ */
+    display: flex;
+
+}
+
+.logo img {
+    width: 320px;
+    object-fit: cover;
+}
+
+.search {
+    width: 25%;
+    height: auto;
+    margin: auto 40px auto auto;
+    display: flex;
+    position: relative;
+    transform: none;
+    /* または適当な変形 */
+}
+
+.search input[type="text"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 280px;
+    /* 横幅の調整 */
+    height: 40px;
+    padding: auto 5px auto auto;
+    /* 内側の余白 */
+    margin: auto;
+    /* 外側の余白 */
+    box-sizing: border-box;
+    /* paddingを含めてサイズを計算 */
+    background-color: #FFFFFF;
+    border: 2px solid #000000;
+    /* 枠線の設定 */
+    border-radius: 4px;
+    /* 角を丸くする */
+    transition: border-color 0.3s;
+    /* フォーカス時のアニメーション */
+    position: relative;
+}
+
+
+.search input {
+    background-color: #FFFFFF;
+    border: 2px solid #002288;
+    height: 30px;
+    width: 90%;
+    /* 横幅の調整 */
+    padding: 0 40px 0 5px;
+}
+
+.search button[type="button"] {
+    width: 30px;
+    height: 30px;
+    color: #FFFFFF;
+    background-color: #555555;
+    text-align: center;
+    position: fixed;
+    z-index: 100;
+    top: 15px;
+    margin: auto auto auto 245px;
+}
+
+.result {
+    width: 280px;
+    height: auto;
+    background: #FFFFFF;
+    position: fixed;
+    top: 50px;
+    margin: auto 20px auto auto;
+    padding: 5px;
+    display: none;
+}
+
+.result p {
+    height: auto;
+    margin: 5px 0;
+    color: #555555;
+}
+
+.result a p {
+    height: auto;
+    color: #333333;
+}
+
+.result a:hover p {
+    color: #FFFFFF;
+    background-color: #555555;
+}
+
+.light {
+    height: auto;
+    color: #333333;
+    pointer-events: auto;
+}
+
+.light:hover {
+    color: #FFFFFF;
+    background-color: #555555;
+    pointer-events: auto;
+}
+
+/* すべてのページに適用　-　メイン */
+
+
+
+.dashboard {
+    width: 100%;
+    height: 400px;
+    background-image: #000000;
+    position: relative;
+    z-index: -10;
+    overflow: hidden;
+}
+
+
+
+.spotlight {
+    background-image: radial-gradient(circle at var(--x, 50%) var(--y, 50%),
+            transparent 0px,
+            transparent 30px,
+            rgba(20, 20, 20, 1) 50px);
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    position: fixed;
+    top: 60px;
+}
+
+.spothidden {
+    background-color:
+        rgba(20, 20, 20, 1);
+    width: 100%;
+    height: 100%;
+    z-index: 20;
+    position: fixed;
+    top: 60px;
+}
+
+
+.dashboard p {
+    position: absolute;
+    color: #FFFFFF;
+    bottom: 70px;
+    right: 210px;
+    font-family: "Shippori Mincho", serif;
+    z-index: 50;
+}
+
+.dashboard img {
+    opacity: 0;
+    position: absolute;
+    z-index: 0;
+    width: 100%;
+    height: 340px;
+    top: 60px;
+    pointer-events: none;
+    object-fit: cover;
+}
+
+.spotframe {
+    width: 100%;
+    height: 340px;
+    z-index: 30;
+    position: absolute;
+    top: 60px;
+    object-fit: cover;
+}
+
+.spotframe img {
+    opacity: 1;
+    position: absolute;
+    height: 340px;
+    top: 0;
+    object-fit: cover;
+    pointer-events: none
+}
+
+.bigbox {
+    width: 100%;
+    height: auto;
+    display: flex;
+    background-color: #FFFFFF;
+}
+
+.column1 {
+    width: 70%;
+    height: auto;
+    min-height: 1080px;
+    /* margin:0 0 0 auto; */
+    background-color: #333333;
+    margin: 0 0 0 auto;
+    /* overflow: hidden; */
+    padding-bottom: 0;
+}
+
+.diaries {
+    width: 100%;
+    height: auto;
+    min-height: 1080px;
+    padding: 0 0 30px 0;
+    background-image: url(../images/corkboard.jpg);
+    background-attachment: fixed;
+    /* 背景を固定する */
+    background-repeat: no-repeat;
+    /* 繰り返さない */
+    background-size: cover;
+    /* 画面全体に合わせる */
+    background-position: center;
+    /* 中央に配置する */
+    position: relative;
+    /* margin:0 auto 30px auto; */
+    z-index: 0;
+}
+
+.diaries-alter {
+    width: 100%;
+    height: 100%;
+    margin: 0 0 0 0;
+    min-height: 1080px;
+    padding: 0 0 0 0;
+    background: linear-gradient(180deg, rgb(30, 30, 30), rgb(70, 90, 90));
+    ;
+    background-attachment: fixed;
+    /* 背景を固定する */
+    background-repeat: no-repeat;
+    /* 繰り返さない */
+    background-size: cover;
+    /* 画面全体に合わせる */
+    background-position: center;
+    /* 中央に配置する */
+    position: relative;
+    /* margin:0 auto 30px auto; */
+    z-index: 0;
+    top: 0px;
+    /* bottom: 30px; */
+}
+
+
+.category .top {
+    background-color: #333333;
+    color: #FFFFFF;
+    height: 70px;
+    line-height: 40px;
+    width: 100%;
+    padding: 10px;
+    font-family: "Shippori Mincho", serif;
+    font-size: 50px;
+    position: absolute;
+    z-index: 70;
+    overflow: hidden;
+    transform: translateX(0);
+    transition: all ease 0.3s
+}
+
+
+
+.category .top.show {
+    background-color: #000000;
+    color: #555555;
+    transform-origin: right top;
+    /*　線の位置を右上スタートにする*/
+    transform: translateX(62%);
+    transition: all ease 0.3s;
+    mix-blend-mode: screen;
+    pointer-events: none;
+}
+
+.category {
+    height: 70px;
+    display: flex;
+    width: 100%;
+    background-color: #333333;
+    position: relative;
+    overflow: hidden;
+}
+
+.categorybox {
+    width: 420px;
+    display: flex;
+    margin: auto auto auto 30px;
+}
+
+.categorybox ul {
+    display: flex;
+    /* justify-content: center; */
+    line-height: 40px;
+    height: 60px;
+    width: 100%;
+    padding: 0 0 0 0;
+    /* background-color: #333333; */
+}
+
+
+
+.category .order {
+    justify-content: center;
+    line-height: 30px;
+    height: 30px;
+    width: 100px;
+    background-color: #FFFFFF;
+    color: #333333;
+    margin: auto 30px auto auto;
+    border-radius: 4px;
+    /* 角を丸くする */
+    position: relative;
+    cursor: pointer;
+    z-index: 100;
+}
+
+/* .category .order p{
+    cursor:pointer;
+} */
+
+.order .pointer0 {
+    position: absolute;
+    background: #333333;
+    height: 24px;
+    width: 24px;
+    top: 3px;
+    left: 73px;
+    border-radius: 2px;
+    /* 角を丸くする */
+    z-index: 10;
+    transition: all 0.3s
+}
+
+.order.ordernew .pointer0 {
+    left: 3px;
+    transition: all 0.3s
+}
+
+.order .new {
+    display: none;
+    position: absolute;
+    left: 32px;
+    font-size: large;
+    /* 初期はoldで行きます。 */
+    transition: all 0.3s
+}
+
+.order.ordernew .new {
+    display: block;
+    /* 初期はoldで行きます。 */
+    transition: all 0.3s
+}
+
+.order .old {
+    display: block;
+    position: absolute;
+    left: 6px;
+    font-size: large;
+    transition: all 0.3s
+}
+
+.order.ordernew .old {
+    display: none;
+    transition: all 0.3s;
+}
+
+ul li {
+    font-family: "Shippori Mincho", serif;
+    font-size: 28px;
+    color: #FFFFFF;
+    cursor: pointer;
+    width: auto;
+    /* gap: 60px; */
+    margin: auto 50px auto 0px;
+    z-index: 10;
+    letter-spacing: 0.05em;
+}
+
+li::first-letter {
+    font-size: 36px;
+    /* color: #AA2244; */
+    font-weight: 500;
+    letter-spacing: 0.1em;
+}
+
+.category .pointer1 {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: #AA0000;
+    transform: rotate(-12deg);
+    z-index: 5;
+    top: 15px;
+    left: 22px;
+    transition: all 0.3s
+}
+
+/* .category .pointer1.active{
+    background-color:#AA0000;
+} */
+
+.category .pointer2 {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: #555555;
+    transform: rotate(-12deg);
+    z-index: 5;
+    top: 15px;
+    left: 110px;
+    /* display:none; */
+    transition: all 0.3s
+}
+
+
+.category .pointer3 {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: #555555;
+    transform: rotate(-12deg);
+    z-index: 5;
+    top: 15px;
+    left: 237px;
+    /* display:none; */
+    transition: all 0.3s
+}
+
+
+.category .pointer4 {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: #555555;
+    transform: rotate(-12deg);
+    z-index: 5;
+    top: 15px;
+    left: 343px;
+    /* display:none; */
+    transition: all 0.3s
+}
+
+.diarybox {
+    display: flex;
+    flex-direction: column-reverse;
+    /* 縦逆方向に並べる */
+}
+
+.diarybox.ordernew {
+    display: flex;
+    flex-direction: column;
+    /* 縦方向に並べる */
+}
+
+.diarybox a {
+    display: block;
+}
+
+.diary {
+    width: stretch;
+    height: 320px;
+    margin: 30px 30px 0 30px;
+    background-image: url(../images/paperback.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.diary:hover {
+    box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s
+}
+
+.title {
+    font-size: 24px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 600;
+    font-style: normal;
+    margin: 0 0 10px 0;
+    width: 100%;
+    height: 32px;
+    padding: 0 0 0 60px;
+    border-bottom: 2px dotted #333333;
+    /* position:relative;
+    left:60px; */
+
+}
+
+.date {
+    width: 80px;
+    height: 80px;
+    background-color: #333333;
+    color: #FFFFFF;
+    font-family: 'Times New Roman', Times, serif;
+    position: absolute;
+    top: -5px;
+    left: -2%;
+    transform: rotate(12deg);
+    z-index: 10;
+    box-shadow: 3px 3px 5px #555555;
+
+}
+
+.big {
+    display: block;
+    font-size: 40px;
+    margin: 12px auto 0px auto;
+    text-align: center;
+    letter-spacing: -0.05em;
+}
+
+.small {
+    display: block;
+    font-size: 24px;
+    margin: -10px auto 0px auto;
+    text-align: center;
+}
+
+.tag {
+    width: 25%;
+    height: 32px;
+    background-color: #333333;
+    color: #FFFFFF;
+    position: absolute;
+    top: -3px;
+    left: 72%;
+    padding: 10px 3px 0 3px;
+    overflow: hidden;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: right;
+}
+
+.thumbnail {
+    display: flex;
+    width: stretch;
+    height: auto;
+}
+
+.img {
+    width: 50%;
+    height: 240px;
+    margin-left: 0;
+    object-fit: cover;
+    background-color: #EEEEEE;
+}
+
+.thumbnail .img img {
+    display: block;
+    width: 90%;
+    height: auto;
+    aspect-ratio: 4/3;
+    margin: 10px auto;
+    object-fit: cover;
+    filter: saturate(30%);
+}
+
+.diary:hover .thumbnail .img img {
+    filter: saturate(100%);
+    transition: all 0.3s
+}
+
+.thumbnail .text {
+    width: 50%;
+    height: 260px;
+    padding: 0 0 0 20px;
+    font-size: 18px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+    font-style: normal;
+
+}
+
+.text1 {
+    font-size: 16px;
+    margin: 20px 0 0 auto;
+    height: 120px;
+    background-image: linear-gradient(90deg, transparent 0%, transparent 50%, #fff 50%, #fff 100%),
+        /* 点線1の色 */
+        linear-gradient(180deg, #ccc 1px, transparent 1px);
+    /* 点線2の色と太さ */
+    background-size: 8px 100%,
+        /* 点線1のサイズ */
+        100% 1.4em;
+    /* 点線2のサイズ */
+    line-height: 1.4em;
+    /* 文字の高さ */
+    padding-bottom: 1px;
+    /* 最終行の下にも罫線を引く */
+    mix-blend-mode: multiply;
+}
+
+.text2 {
+    font-size: 16px;
+    margin: 0px 0 20px auto;
+    padding: 0px auto 0 auto;
+    font-weight: 600;
+    height: 20px;
+    position: relative;
+    top: 80px;
+    border-bottom: 2px dotted #333333;
+}
+
+/* .diary2 {
+    width: stretch;
+    height: 320px;
+margin:20px;
+background-color: ivory;
+}
+
+.diary3 {
+    width: stretch;
+    height: 320px;
+margin:20px;
+background-color: ivory;
+} */
+
+.column2 {
+    width: 30%;
+    height: auto;
+    margin: 0 0 0 auto;
+    background-image: url(../images/column2back.jpg);
+    background-attachment: fixed;
+    position: relative;
+    padding: 0;
+    overflow: clip;
+}
+
+.borderline {
+    width: 13px;
+    height: 100vh;
+    position: absolute;
+    background-image: repeating-linear-gradient(-50deg,
+            /* 角度 (-45deg または 45deg) */
+            #AA6688 0 8px,
+            /* 1色目 */
+            #ffffff 8px 16px,
+            /* 1色目の太さ・位置 */
+            #6699AA 16px 24px,
+            /* 2色目（切り替わり位置） */
+            #ffffff 24px 32px
+            /* 2色目の太さ・位置 */
+        );
+    z-index: 10;
+    top: -20px;
+    right: 10px;
+    mix-blend-mode: multiply;
+    background-attachment: fixed;
+    opacity: 30%;
+    overflow: hidden;
+}
+
+.smallbox2 {
+    position: sticky;
+    top: 70px;
+    margin: 0;
+    height: auto;
+}
+
+a {
+    cursor: pointer;
+}
+
+a:link {
+    color: #333333;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #333333;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #AA0000;
+    text-decoration: none;
+}
+
+a:active {
+    color: #AA0000;
+    text-decoration: none;
+}
+
+
+
+.profile {
+    width: 90%;
+    height: auto;
+    object-fit: cover;
+    /* overflow: hidden; */
+    margin: 0px auto 20px auto;
+    padding: 30px 0 0 0;
+}
+
+.portrait img {
+    display: block;
+    width: 70%;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    margin: auto auto 10px auto;
+}
+
+.latest {
+    width: 90%;
+    height: 180px;
+    position: sticky;
+    padding: 20px 0 0 0;
+}
+
+p .subtitle {
+    font-size: 24px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+    font-style: normal;
+    margin: 10px auto 10px auto;
+}
+
+.latest .subtitle {
+    font-size: 24px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+    font-style: normal;
+    margin: 0px auto 10px auto;
+    padding: 10px 0 0 0;
+    position: sticky;
+    border-top: 1px solid #000000;
+}
+
+.links p {
+    height: 24px;
+    margin: 10px auto 10px 0;
+    position: sticky;
+    display: block;
+    padding: 10px 0 0 0;
+}
+
+.links {
+    width: 90%;
+    position: sticky;
+    height: 150px;
+    margin: 30px auto 30px auto;
+    padding: 20px 0 0 0;
+}
+
+.profile .subtitle {
+    font-size: 24px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+    font-style: normal;
+    margin: 0 auto 10px 0px;
+
+    padding: 10px 0 0 0;
+    position: sticky;
+}
+
+.links .subtitle {
+    font-size: 24px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+    font-style: normal;
+    margin: 10px auto 10px auto;
+    padding: 10px 0 0 0;
+    position: sticky;
+    border-top: 1px solid #000000;
+}
+
+.tips .subtitle {
+    font-size: 24px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+    font-style: normal;
+    margin: 10px auto 10px auto;
+    padding: 10px 0 0 0;
+    position: sticky;
+    border-top: 1px solid #000000;
+}
+
+.profile .subtitle::first-letter {
+    font-size: 24px;
+    font-weight: 500;
+    color: #FFFFFF;
+    height: 24px;
+    width: 24px;
+}
+
+.links .subtitle::first-letter {
+    font-size: 24px;
+    font-weight: 500;
+    color: #FFFFFF;
+    height: 24px;
+    width: 24px;
+}
+
+.tips .subtitle::first-letter {
+    font-size: 24px;
+    font-weight: 500;
+    color: #FFFFFF;
+    height: 24px;
+    width: 24px;
+}
+
+.latest .subtitle::first-letter {
+    font-size: 24px;
+    font-weight: 500;
+    color: #FFFFFF;
+    height: 24px;
+    width: 24px;
+}
+
+.subtitle .U {
+    display: inline-block;
+    background-color: #EE33CC;
+    padding: 1px 2px 1px 4px;
+    color: #FFFFFF;
+}
+
+.R {
+    display: inline-block;
+    background-color: #EEEE33;
+    padding: 1px 4px 1px 7px;
+    color: #000000;
+}
+
+.L {
+    display: inline-block;
+    background-color: #33EEEE;
+    padding: 1px 7px 1px 7px;
+    color: #000000;
+}
+
+.I {
+    display: inline-block;
+    background-color: #FFFFFF;
+    padding: 0px 10px 0px 10px;
+    color: #000000;
+}
+
+/* .pages {
+    /* margin:0 0 10px 10px; */
+
+.latest .pages a {
+    font-size: 16px;
+    height: 12px;
+    margin: 0 auto 0 0;
+
+    position: sticky;
+    display: block;
+}
+
+.tips {
+    width: 90%;
+    height: auto;
+    margin: 10px auto 30px auto;
+    font-size: 16px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1.5;
+}
+
+.locked {
+    width: 90%;
+    height: auto;
+    margin: 10px auto 10px auto;
+    background-color: #333333;
+    padding: 10px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.enter {
+    height: 50px;
+    width: 50%;
+    margin: 10px auto 0px auto;
+    background-color: #FFFFFF;
+
+    cursor: pointer;
+    position: relative;
+
+}
+
+.enter p {
+    position: relative;
+    font-size: 32px;
+    line-height: 50px;
+    color: #333333;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    z-index: 10;
+}
+
+.door1 {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50%;
+    height: 50px;
+    background: #ff0000;
+    transform: scale(0, 1);
+    /*縮尺を左右が0倍　上下を1倍にする (はじめは線が見えない状態にする)*/
+    transform-origin: left top;
+    /*　線の位置を左上スタートにする*/
+    transition: transform .3s;
+    z-index: 1;
+}
+
+.enter:hover .door1 {
+    transform: scale(1, 1);
+    /*縮尺を左右が1倍　上下を1倍にする (線が見えるようにする)*/
+}
+
+.door2 {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 50%;
+    height: 50px;
+    background: #ff0000;
+    transform: scale(0, 1);
+    /*縮尺を左右が0倍　上下を1倍にする (はじめは線が見えない状態にする)*/
+    transform-origin: right top;
+    /*　線の位置を左上スタートにする*/
+    transition: transform .3s;
+    z-index: 1;
+}
+
+.enter:hover .door2 {
+    transform: scale(1, 1);
+    /*縮尺を左右が1倍　上下を1倍にする (線が見えるようにする)*/
+}
+
+.enter:hover p {
+    color: #FFFFFF;
+    transition: all .3s;
+    z-index: 10;
+}
+
+.overlay {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    display: none;
+}
+
+.overlayback {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    z-index: 100;
+    background-color: rgba(0, 0, 0, 0.5);
+    mix-blend-mode: multiply;
+    top: 0;
+}
+
+.overlaybox {
+    width: 400px;
+    height: 200px;
+    padding: 10px;
+    background-color: #000000;
+    color: #FFFFFF;
+
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    display: block;
+    mix-blend-mode: normal;
+    z-index: 1000
+}
+
+.overlaybox p {
+    font-size: 20px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+    font-style: normal;
+    margin: 10px auto 10px auto;
+    display: block;
+    width: 340px;
+    height: 30px;
+    text-align: center;
+}
+
+.overlaybox input {
+    width: 320px;
+    height: 40px;
+    color: #333333;
+    background: #FFFFFF;
+    margin: 10px auto 10px auto;
+    display: block;
+}
+
+.overlaybox button[type="button"] {
+    width: 180px;
+    height: 60px;
+    font-size: 24px;
+    font-family: "Shippori Mincho", serif;
+    color: #FFFFFF;
+    background-color: #AA0000;
+    border: 2px solid;
+    border-radius: 7px;
+    text-align: center;
+    z-index: 100;
+    display: block;
+    margin: 20px auto;
+}
+
+/* footer {
+    width: 100%;
+    height: 50px;
+}
+
+footer p {
+    font-size: 10pt;
+    text-align: center;
+    margin: auto auto;
+    line-height: 50px;
+    color: #FFFFFF;
+    background: #333333;
+} */
+
+/* すべてのページに適用　-　フッター */
+
+footer {
+    width: 100%;
+    height: 50px;
+}
+
+footer p {
+    font-size: 10pt;
+    text-align: center;
+    margin: auto auto;
+    line-height: 20px;
+    color: #FFFFFF;
+    background: #333333;
+    padding: 10px;
+}
+
+/* ここから各日記 */
+
+.notes {
+    width: 90%;
+    height: auto;
+    background-image: url(../images/paperback.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 0 auto 30px auto;
+    position: relative;
+    top: 30px;
+    display: block;
+}
+
+.notes.alter {
+    width: 90%;
+    height: auto;
+    background-color: #333333;
+    background-image: none;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 0 auto 30px auto;
+    position: relative;
+    display: block;
+    color: #ffffff;
+}
+
+.notes.alter .img {
+    width: 100%;
+    height: auto;
+}
+
+.notes.alter img {
+    width: 100%;
+    height: auto;
+}
+
+.smartphone {
+    height: auto;
+    width: 50%;
+    margin-left: 0;
+}
+
+.smartphone img {
+    height: auto;
+    width: 400px;
+}
+
+
+
+.notes .date {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: -5px;
+    z-index: 10;
+}
+
+.notes .date .big {
+    display: block;
+    font-size: 44px;
+    margin: 14px auto 0px auto;
+    text-align: center;
+    letter-spacing: -0.05em;
+}
+
+.notes .date .small {
+    display: block;
+    font-size: 28px;
+    margin: -10px auto 0px auto;
+    text-align: center;
+}
+
+.flower {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: -90px;
+    left: -90px;
+    overflow: visible;
+    z-index: 0;
+}
+
+.flower img {
+    width: 250px;
+    height: 250px;
+    filter: saturate(70%);
+}
+
+.notes .tag {
+    width: 25%;
+    height: 32px;
+    background-color: #333333;
+    color: #FFFFFF;
+    position: absolute;
+    top: -6px;
+    left: 65%;
+    padding: 10px 3px 3px 3px;
+    overflow: hidden;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align: right;
+}
+
+.notes .title {
+    font-size: 28px;
+    margin: 0 0 30px 0;
+    width: 100%;
+    height: 60px;
+    line-height: 60px;
+    padding: 0 0 0 90px;
+    position: relative;
+    z-index: 10;
+    text-shadow: 0px 0px 4px #FFFFFF;
+}
+
+.notes.alter .titlebox {
+    width: 100%;
+    height: 36px;
+    padding: 5px;
+    display: flex;
+    margin: 0 0 20px 0;
+}
+
+.notes.alter .title {
+    font-size: 24px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0 0 0px 0;
+    width: 100%;
+    height: 32px;
+    line-height: 24px;
+    padding: 0;
+    /* padding: 0 0 0 30px; */
+    border-bottom: 2px dotted #FFFFFF;
+    /* position:relative;
+    left:60px; */
+    text-shadow: none;
+    position: relative;
+
+}
+
+
+.bigimg {
+    background-color: #EEEEEE;
+    width: 550px;
+    height: 400px;
+    padding: 20px;
+    position: relative;
+}
+
+.bigimg .bigframe {
+    background-color: #EEEEEE;
+    width: 480px;
+    height: auto;
+    aspect-ratio: 3/2;
+    position: relative;
+    overflow: hidden;
+    margin: 20px auto;
+}
+
+.bigimg img {
+    width: 480px;
+    height: auto;
+    aspect-ratio: 3/2;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+}
+
+.bigimg img.smart {
+    width: 440px;
+    height: auto;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto;
+}
+
+.bigimg .moving {
+    width: 5000px;
+    height: 1000px;
+    position: relative;
+}
+
+.bigimg .moving2 {
+    width: 925px;
+    height: 400px;
+    position: relative;
+}
+
+
+.moving img {
+    width: 480px;
+    height: 400px;
+    position: absolute;
+    z-index: 100;
+    pointer-events: none;
+}
+
+.moving2 img {
+    width: 833px;
+    height: 360px;
+    margin: 0;
+    position: absolute;
+    right: 420px;
+    top: -40px;
+    /* pointer-events: none; */
+}
+
+
+.moving img.backimg {
+    width: 2600px;
+    height: 700px;
+    max-width: 1800px;
+    z-index: 99;
+    position: absolute;
+    left: -810px;
+    top: -150px;
+    pointer-events: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.moonbox {
+    width: 160px;
+    height: 160px;
+    position: absolute;
+    top: 110px;
+    left: 195px;
+    z-index: 100;
+    overflow: hidden;
+}
+
+.moonshadow {
+    width: 160px;
+    height: 160px;
+    border-radius: 80px;
+    mix-blend-mode: multiply;
+    background-color: #AA4444;
+    border: #444444 8px solid;
+    position: absolute;
+    left: -160px;
+    z-index: 200;
+    filter: blur(10px);
+}
+
+img.moon {
+    width: 160px;
+    height: 160px;
+    position: absolute;
+    top: -20px;
+}
+
+.q7box {
+    display: flex;
+    width: 480px;
+    height: 320px;
+}
+
+.q7box .q71 {
+    height: auto;
+    width: 380px;
+}
+
+.q7box .q72 {
+    height: auto;
+    width: 362px;
+}
+
+.q7box .q73 {
+    height: auto;
+    width: 216px;
+}
+
+.q7box img {
+    max-width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.visible-a {
+    display: none;
+}
+
+.credit7 {
+    font-size: 10pt;
+    position: absolute;
+    bottom: 10px;
+    right: 30px;
+}
+
+.notes .text {
+    width: 550px;
+    height: auto;
+    margin: 20px auto;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+}
+
+.notes .text1 {
+    width: 550px;
+    height: auto;
+    background-image: linear-gradient(90deg, transparent 0%, transparent 50%, #fff 50%, #fff 100%),
+        /* 点線1の色 */
+        linear-gradient(180deg, #ccc 1px, transparent 1px);
+    /* 点線2の色と太さ */
+    background-size: 8px 100%,
+        /* 点線1のサイズ */
+        100% 1.6em;
+    /* 点線2のサイズ */
+    line-height: 1.6em;
+    /* 文字の高さ */
+    padding-bottom: 1px;
+    /* 最終行の下にも罫線を引く */
+    mix-blend-mode: multiply;
+    margin: 20px auto;
+}
+
+.notes.alter .text1 {
+    width: 550px;
+    height: auto;
+    background-image: linear-gradient(90deg, transparent 0%, transparent 50%, #000 50%, #000 100%),
+        /* 点線1の色 */
+        linear-gradient(180deg, #ccc 1px, transparent 1px);
+    /* 点線2の色と太さ */
+    background-size: 8px 100%,
+        /* 点線1のサイズ */
+        100% 1.6em;
+    /* 点線2のサイズ */
+    line-height: 1.6em;
+    /* 文字の高さ */
+    padding-bottom: 1px;
+    /* 最終行の下にも罫線を引く */
+    mix-blend-mode: screen;
+    margin: 20px auto;
+    text-align: right;
+    position: relative;
+}
+
+.notes.alter .text {
+    width: 100%;
+    height: auto;
+    background-image: linear-gradient(90deg, transparent 0%, transparent 50%, #000 50%, #000 100%),
+        /* 点線1の色 */
+        linear-gradient(180deg, #333333 1px, transparent 1px);
+    /* 点線2の色と太さ */
+    background-size: 8px 100%,
+        /* 点線1のサイズ */
+        100% 1.6em;
+    /* 点線2のサイズ */
+    line-height: 1.6em;
+    /* 文字の高さ */
+    padding-bottom: 1px;
+    /* 最終行の下にも罫線を引く */
+    mix-blend-mode: screen;
+    margin: 20px auto;
+    text-align: right;
+}
+
+.textbox1 {
+    padding: 20px;
+    border: #FFFFFF 2px solid;
+}
+
+.notes.alter .textbox1 .text1 {
+    text-align: left;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    background-image: linear-gradient(90deg, transparent 0%, transparent 50%, #000 50%, #000 100%),
+        /* 点線1の色 */
+        linear-gradient(180deg, #555555 1px, transparent 1px);
+    /* 点線2の色と太さ */
+    padding-bottom: 1px;
+}
+
+.letterbox1 {
+    font-size: 84px;
+    font-family: "Shippori Mincho", serif;
+    color: #313131;
+    position: absolute;
+    top: 360px;
+    right: 80px;
+    z-index: 100;
+}
+
+.textbox2 {
+    padding: 20px;
+    border: #FFFFFF 2px solid;
+}
+
+.textbox3 {
+    padding: 20px;
+    border: #FFFFFF 2px solid;
+}
+
+.textbox4 {
+    padding: 20px;
+    border: #FFFFFF 2px solid;
+}
+
+.textbox5 {
+    padding: 20px;
+    border: #FFFFFF 2px solid;
+}
+
+.textbox6 {
+    padding: 20px;
+    border: #FFFFFF 2px solid;
+}
+
+
+.textbox7 {
+    padding: 20px;
+    border: #FFFFFF 2px solid;
+}
+
+.textbox8 {
+    padding: 20px;
+    border: #FFFFFF 2px solid;
+}
+
+
+
+.cards {
+    width: 100%;
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+    top: -100px;
+}
+
+.tape1 {
+    width: 1080px;
+    height: 20px;
+    background: repeating-linear-gradient(135deg, #333333, #333333 20px, #CCBB33 20px, #CCBB33 40px);
+    position: absolute;
+    transform: rotate(-20deg);
+    top: 100px;
+    left: -50px;
+    box-shadow: 3px 3px 5px #000000;
+    z-index: 10;
+}
+
+.tape2 {
+    width: 1080px;
+    ;
+    height: 20px;
+    background: repeating-linear-gradient(135deg, #DDDDDD, #DDDDDD 20px, #AA0000 20px, #AA0000 40px);
+    position: absolute;
+    transform: rotate(15deg);
+    top: 245px;
+    left: -50px;
+    box-shadow: 3px 3px 5px #000000;
+    z-index: 8;
+}
+
+.answerbox {
+    height: 140px;
+    width: 280px;
+    margin: 10px 40px 10px auto;
+    background-color: #EEEEEE;
+    color: #333333;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 20px;
+    display: block;
+    box-shadow: 3px 3px 5px #000000;
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    z-index: 100;
+}
+
+.afteranswer {
+    height: 150px;
+    width: 290px;
+    background-color: #333333;
+    position: absolute;
+    top: 20px;
+    right: 0px;
+    margin: 0 43px 0 auto;
+    transform: rotate(5deg);
+    z-index: 70;
+    box-shadow: 3px 3px 5px #000000;
+}
+
+
+
+.answerbox p {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    margin: 0px auto 10px auto;
+}
+
+.answerbox input {
+    width: 220px;
+    height: 28px;
+    color: #333333;
+    background: #FFFFFF;
+    margin: 5px auto 5px auto;
+    display: block;
+    font-size: 18px;
+    border-bottom: #333333 1px solid;
+}
+
+.answerbox button {
+    width: 120px;
+    height: 40px;
+    background-color: #AA0000;
+    color: #FFFFFF;
+    border: 2px solid;
+    border-radius: 7px;
+    margin: 5px auto 5px auto;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 600;
+}
+
+.response {
+    background-color: #333333;
+    color: #FFFFFF;
+    width: 300px;
+    height: 100px;
+    position: absolute;
+    z-index: 50;
+    font-size: 16px;
+    padding: 20px 10px;
+    top: 150px;
+    left: 60px;
+    box-shadow: 3px 3px 5px #000000;
+    border-radius: 10px;
+    outline-offset: -5px;
+    outline: solid 2px #FFFFFF;
+}
+
+.response p {
+    width: auto;
+    height: 20px;
+    text-align: center;
+}
+
+.interesting {
+    width: 110px;
+    height: 30px;
+    display: flex;
+    margin: 10px auto;
+    position: relative;
+}
+
+.int {
+    width: 80px;
+    height: 30px;
+    line-height: 30px;
+    background-color: #FFFFFF;
+    color: #333333;
+    text-align: center;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+.incount {
+    height: 30px;
+    width: 30px;
+    padding: auto 0;
+    text-align: center;
+    position: absolute;
+    left: 95px;
+    font-size: 24px;
+    font-family: "R-garamond", serif;
+    font-weight: 700;
+}
+
+.direction {
+    font-size: 50px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 600;
+    position: absolute;
+    top: 200px;
+    right: 50px;
+    transform: rotate(15deg);
+    color: #555555;
+    mix-blend-mode: multiply;
+}
+
+.triangle {
+    background-color: #333333;
+    width: 100%;
+    height: 210px;
+    clip-path: polygon(0 0, 0% 100%, 100% 100%, 100% 96%);
+    position: absolute;
+    top: 135px;
+    z-index: 5;
+}
+
+.comments {
+    height: auto;
+    width: 100%;
+    background-color: #333333;
+    padding: 10px 0;
+    position: relative;
+    top: -137px;
+    z-index: 0;
+}
+
+.comments ol {
+    counter-reset: number;
+    list-style: none;
+}
+
+/* .comments ol li {
+   
+} */
+
+li .name::after {
+    counter-increment: number;
+    content: counter(number, decimal-leading-zero);
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-family: "R-garamond", serif;
+    font-weight: 700;
+    font-size: 70px;
+    color: #AAAAAA;
+    mix-blend-mode: multiply;
+}
+
+.comment {
+
+    width: 90%;
+    background-color: #EEEEEE;
+    height: auto;
+    border-radius: 7px;
+    padding: 10px 10px;
+    margin: 10px auto 10px auto;
+
+}
+
+.comment .user {
+    display: flex;
+    font-size: 20px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 800;
+    height: 40px;
+    position: relative;
+}
+
+.user img {
+    height: 40px;
+    width: 40px;
+    margin: 0;
+    border-radius: 20px;
+}
+
+.user .name {
+    height: 40px;
+    width: 70%;
+    line-height: 40px;
+    margin: 0 auto 0 20px;
+}
+
+.comment .text1 {
+    height: auto;
+    padding: 0 0 10px 0;
+}
+
+.white {
+    color: #FDFBFB;
+}
+
+.close {
+    width: 90%;
+    background-color: #555555;
+    height: auto;
+    padding: 10px;
+    border-radius: 7px;
+    color: #FFFFFF;
+}
+
+.K {
+    background-color: #333333;
+    height: auto;
+    color: #FFFFFF;
+    font-size: 24px;
+    font-family: "Yu Mincho", serif;
+    font-weight: 700;
+    height: 40px;
+    width: 40px;
+    padding: 7px;
+    margin: 0 auto 10px auto;
+}
+
+.U {
+    background-color: #333333;
+    height: 30px;
+    width: 30px;
+    position: sticky;
+    top: -100px;
+    left: -50px;
+}
+
+
+
+/* ここから隠しページ */
+
+.discover-date {
+    width: 80px;
+    height: 80px;
+    background-color: #333333;
+    color: #FFFFFF;
+    font-family: 'Times New Roman', Times, serif;
+    position: absolute;
+    top: -5px;
+    left: -2%;
+    transform: rotate(12deg);
+    z-index: 10;
+    box-shadow: 3px 3px 5px #555555;
+}
+
+.s-diary {
+    width: stretch;
+    height: 320px;
+    margin: 30px 30px 0 30px;
+    background-color: #AAAAAA;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.s-diary:hover {
+    box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s;
+    background-color: #EECCDD;
+}
+
+.s-diary:hover .discover-date {
+    background-color: #FF88CC;
+    color: #AA0000;
+    transition: all 0.3s;
+}
+
+.s-column1 {
+    width: 70%;
+    height: auto;
+    min-height: 1080px;
+    /* margin:0 0 0 auto; */
+    background-color: #FF88CC;
+    margin: 0 0 0 auto;
+    /* overflow: hidden; */
+}
+
+.secret {
+    width: 97%;
+    height: 100%;
+    min-height: 1080px;
+    padding: 20px 0px 20px 10px;
+    margin: 0 auto 0 30px;
+    background-color: #EECCDD;
+    position: relative;
+    color: #FFFFFF;
+    border-left: 3px solid #FFFFFF;
+    /* margin:0 auto 30px auto; */
+}
+
+.from {
+    color: #333333;
+    margin: 0 0 10px 0;
+}
+
+.s-diaries {
+    width: 97%;
+    height: auto;
+    background-color: #FFFFFF;
+    padding: 10px;
+    margin: 10px 0 10px 0;
+}
+
+.s-titlebox {
+    width: 100%;
+    height: 36px;
+    padding: 5px;
+    background-color: #FFAADD;
+    display: flex;
+    margin: 0 0 10px 0;
+}
+
+.profilebox2 .s-titlebox {
+    width: 100%;
+    height: 36px;
+    padding: 5px;
+    background-color: #AACCCC;
+    display: flex;
+    margin: 0 0 10px 0;
+}
+
+
+.s-title {
+    font-size: 24px;
+    font-weight: 600;
+    font-style: normal;
+    color: #DD4488
+}
+
+.profilebox2 .s-title {
+    font-size: 24px;
+    font-weight: 600;
+    font-style: normal;
+    color: #335577
+}
+
+.s-date {
+    font-size: 16px;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 600;
+    font-style: normal;
+    width: auto;
+    margin: auto 0 0 auto;
+    display: block;
+    color: #000000;
+}
+
+.s-text {
+    color: #000000;
+    height: auto;
+    background-image: linear-gradient(90deg, transparent 0%, transparent 50%, #FFFFFF 50%, #FFFFFF 100%),
+        /* 点線1の色 */
+        linear-gradient(180deg, #AAAAAA 1px, transparent 1px);
+    /* 点線2の色と太さ */
+    background-size: 8px 100%,
+        /* 点線1のサイズ */
+        100% 1.4em;
+    /* 点線2のサイズ */
+    line-height: 1.4em;
+    /* 文字の高さ */
+    mix-blend-mode: normal;
+    border-bottom: 2px dotted #000000;
+    color: #000000;
+}
+
+.s-text a:link {
+    color: #AA0000;
+    text-decoration: none;
+}
+
+.s-text a:visited {
+    color: #AA0000;
+    text-decoration: none;
+}
+
+.s-text a:hover {
+    color: #FF0000;
+    text-decoration: none;
+}
+
+.s-text a:active {
+    color: #FF0000;
+    text-decoration: none;
+}
+
+.s-commentbox {
+    margin: 0 0 10px 0;
+    width: 100%;
+    height: auto;
+}
+
+.s-comment {
+    margin: 10px 0;
+    padding: 7px;
+    border-radius: 7px;
+    outline: solid 1px #000000;
+    color: #000000;
+}
+
+.s-user {
+    display: flex;
+    font-size: 20px;
+    font-weight: 400;
+    height: 30px;
+    position: relative;
+    color: #000000;
+    border-bottom: 2px dotted #FFAADD;
+    margin: 0 0 5px 0;
+    text-align: right;
+}
+
+.s-user2 {
+    display: flex;
+    font-size: 20px;
+    font-weight: 400;
+    height: 30px;
+    position: relative;
+    color: #888888;
+    border-bottom: 2px dotted #888888;
+    margin: 0 0 5px 0;
+    text-align: right;
+}
+
+.profilebox {
+    background-color: #FFFFFF;
+    width: 97%;
+    height: auto;
+    padding: 10px;
+    margin: 0 0 10px 0;
+}
+
+.profilebox2 {
+    background-color: #FFFFFF;
+    width: 97%;
+    height: auto;
+    padding: 10px;
+    margin: 0 0 10px 0;
+}
+
+
+.s-prof {
+    display: flex;
+    width: 100%;
+    height: 200px;
+}
+
+.s-portrait {
+    width: 30%;
+    height: auto;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+}
+
+.s-portrait img {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    margin: auto auto;
+}
+
+.s-prof table {
+    width: 70%;
+    border: #FFAADD solid 2px;
+
+}
+
+.s-prof table th {
+    width: 20%;
+    border: #FFFFFF solid 1px;
+    background-color: #FFAADD;
+    padding: 5px;
+}
+
+.s-prof table td {
+    width: 75%;
+    background-color: #FFFFFF;
+    border: #FFAADD solid 1px;
+    color: #000000;
+    margin: 0 auto;
+    padding: 5px;
+}
+
+.s-title2 {
+    font-size: 18px;
+    font-weight: 600;
+    font-style: normal;
+    background-color: #FFAADD;
+    color: #FFFFFF;
+    margin: 10px 0 0 0;
+    padding: 5px;
+    border: #FFAADD solid 2px;
+    border-bottom: 0px;
+}
+
+
+
+
+.s-titlebox .s-title2 {
+    margin: 0 0 0 0;
+    padding: 0px;
+}
+
+.s-friend table {
+    width: 100%;
+    border: #FFAADD solid 2px;
+    margin: 0 0 10px 0;
+}
+
+.s-friend table th {
+    width: 70%;
+    color: #FFAADD;
+    background-color: #FFFFFF;
+    padding: 5px;
+    border: #FFAADD solid 1px;
+}
+
+.s-friend table th.s-fr1 {
+    width: 30%;
+}
+
+.s-friend table td {
+    width: 70%;
+    background-color: #FFFFFF;
+    border: #FFAADD solid 1px;
+    color: #000000;
+    margin: 0 auto;
+    padding: 5px;
+}
+
+.profilebox2 .s-prof table {
+    border: #AACCCC solid 2px;
+}
+
+.profilebox2 .s-prof table th {
+    width: 20%;
+    border: #FFFFFF solid 1px;
+    background-color: #AACCCC;
+    padding: 5px;
+}
+
+.profilebox2 .s-prof table td {
+    width: 75%;
+    background-color: #FFFFFF;
+    border: #AACCCC solid 1px;
+    color: #000000;
+    margin: 0 auto;
+    padding: 5px;
+}
+
+.profilebox2 .s-title2 {
+    background-color: #AACCCC;
+    color: #FFFFFF;
+
+    border: #AACCCC solid 2px;
+
+}
+
+.profilebox2 .s-friend table {
+    width: 100%;
+    border: #AACCCC solid 2px;
+    margin: 0 0 10px 0;
+}
+
+.profilebox2 .s-friend table th {
+    width: 70%;
+    color: #AACCCC;
+    background-color: #FFFFFF;
+    padding: 5px;
+    border: #AACCCC solid 1px;
+}
+
+.profilebox2 .s-friend table td {
+    width: 70%;
+    background-color: #FFFFFF;
+    border: #AACCCC solid 1px;
+    color: #000000;
+    margin: 0 auto;
+    padding: 5px;
+}
+
+.s-friend table td.s-fr1 {
+    width: 30%;
+}
+
+.s-new p {
+    color: #000000;
+}
+
+.s-new a:link {
+    color: #AA0000;
+    text-decoration: none;
+}
+
+.s-new a:visited {
+    color: #AA0000;
+    text-decoration: none;
+}
+
+.s-new a:hover {
+    color: #FF0000;
+    text-decoration: none;
+}
+
+.s-new a:active {
+    color: #FF0000;
+    text-decoration: none;
+}
+
+
+
+
+/* ここからQandAm */
+
+.q-bigbox {
+    height: auto;
+    width: 100%;
+    max-width: 1080px;
+    padding: 70px 20px 50px 20px;
+    position: relative;
+    background-color: #DDFFFF;
+}
+
+.q-title {
+    height: auto;
+    font-size: 26px;
+    border-bottom: #333333;
+    margin: 10px 0;
+}
+
+.q-title img {
+    width: 720px;
+    height: auto;
+    margin: 0 0 20px 0;
+}
+
+
+.q-subtitle {
+    height: auto;
+    font-size: 16pt;
+    margin: 10px 0;
+}
+
+.q-text {
+    height: auto;
+    margin: 10px;
+    line-height: 24px;
+}
+
+.q-result {
+    margin: 10px 0 0 0;
+    line-height: 30px;
+}
+
+footer p.q-footer {
+    font-size: 10pt;
+    text-align: center;
+    margin: auto auto;
+    line-height: 20px;
+    color: #FFFFFF;
+    background: #333333;
+    padding: 10px;
+    position: relative;
+}
+
+.logo-q {
+    width: 240px;
+    height: auto;
+    margin: 0 auto 0 30px;
+    justify-content: center;
+    /* 横方向の中央寄せ */
+    align-items: center;
+    /* 縦方向の中央寄せ */
+    display: flex;
+
+}
+
+.logo-q img {
+    width: 240px;
+    object-fit: cover;
+}
+
+.q-message p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+}
+
+.q-message .q-m1 {
+    font-size: 14px;
+    line-height: 28px;
+    color: #555555;
+}
+
+
+/* ここから星野 */
+
+
+.background-h {
+    width: 100vw;
+    height: 100vh;
+    max-width: none;
+    /* max-height: none; */
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1000;
+    background-image: none;
+    background: #000000;
+
+}
+
+.logo-h {
+    width: 320px;
+    height: auto;
+    margin: 0 auto 0 30px;
+    justify-content: left;
+    /* 横方向の中央寄せ */
+    align-items: center;
+    /* 縦方向の中央寄せ */
+    display: flex;
+    color: #FFFFFF;
+    font-size: 16pt;
+}
+
+.diaries-h {
+    width: 100%;
+    height: auto;
+    min-height: 1080px;
+    padding: 0 0 30px 0;
+    background-color: #333333;
+    position: relative;
+    /* margin:0 auto 30px auto; */
+    z-index: 0;
+}
+
+.diaries-h .notes {
+    background-color: #555555;
+    background-image: none;
+}
+
+.diaries-h .title {
+    color: #FFFFFF;
+    text-shadow: 0px 0px 4px #000000;
+    border-bottom: #FFFFFF solid 2px;
+    text-align: center;
+    padding: 0;
+    font-family: 'Yu Gothic';
+    font-weight: 600;
+}
+
+.diaries-h .notes .date {
+    color: #000000;
+    font-family: 'Times New Roman', Times, serif;
+    position: absolute;
+    top: -5px;
+    left: -2%;
+    z-index: 10;
+    font-weight: 600;
+}
+
+.diaries-h .notes .text {
+    color: #FFFFFF;
+    position: relative;
+    z-index: 10;
+    width: 100%;
+}
+
+.diaries-h .notes .video {
+    color: #FFFFFF;
+    position: relative;
+    z-index: 10;
+    width: 480px;
+    aspect-ratio: 4/3;
+    margin: 0 auto 30px auto;
+    overflow: hidden;
+    background-color: #333333;
+}
+
+.video video {
+    width: 100%;
+    aspect-ratio: 16/9;
+    margin: 45px 0;
+}
+
+.video h2 {
+    position: absolute;
+    height: 28px;
+    font-size: 16pt;
+    line-height: 16pt;
+    top: 10px;
+    left: 10px;
+}
+
+.diaries-h .notes .text1 {
+    background-image: linear-gradient(90deg, transparent 0%, transparent 50%, #555555 50%, #555555 100%),
+        /* 点線1の色 */
+        linear-gradient(180deg, #777777 1px, transparent 1px);
+    /* 点線2の色と太さ */
+    background-size: 8px 100%,
+        /* 点線1のサイズ */
+        100% 1.4em;
+    /* 点線2のサイズ */
+    line-height: 1.4em;
+    /* 文字の高さ */
+    padding-bottom: 1px;
+    /* 最終行の下にも罫線を引く */
+    width: 95%;
+}
+
+.diaries-h .notes .text-end {
+    color: #FFFFFF;
+    font-size: 10pt;
+    text-align: right;
+    border-bottom: #FFFFFF solid 2px;
+}
+
+.column2-h {
+    width: 30%;
+    height: auto;
+    margin: 0 0 0 auto;
+    background-color: #888888;
+    position: relative;
+    padding: 0;
+
+}
+
+.profile-h {
+    color: #FFFFFF;
+    background-color: #555555;
+    width: 90%;
+    height: auto;
+    margin: 30px auto 10px auto;
+    padding: 10px;
+}
+
+.profile-h p {
+    font-size: 16px;
+}
+
+.profile-h .name {
+    color: #FFFFFF;
+    background-color: #555555;
+    width: 100%;
+    height: auto;
+    font-size: 20px;
+    line-height: 30px;
+    margin: 0 0 10px 0;
+    border-bottom: #FFFFFF solid 2px;
+}
+
+.latest-h {
+    color: #FFFFFF;
+    background-color: #555555;
+    width: 90%;
+    height: auto;
+    margin: 20px auto 10px auto;
+    padding: 10px;
+}
+
+.latest-h .subtitle {
+    height: 30px;
+    font-size: 20px;
+    line-height: 30px;
+    margin: 0 0 10px 0;
+    border-bottom: #FFFFFF solid 2px;
+}
+
+
+.links-h {
+    color: #FFFFFF;
+    background-color: #555555;
+    width: 90%;
+    height: auto;
+    margin: 20px auto 10px auto;
+    padding: 10px;
+}
+
+.links-h .subtitle {
+    height: 30px;
+    font-size: 20px;
+    line-height: 30px;
+    margin: 0 0 10px 0;
+    border-bottom: #FFFFFF solid 2px;
+}
+
+.links-h p {
+    color: #FFFFFF;
+    height: auto;
+    font-size: 16px;
+    line-height: 16px;
+    margin: 10px 0 auto 0;
+    padding: 0 0 10px 0;
+    border-bottom: #FFFFFF solid 1px;
+}
+
+
+.links-h a p {
+    color: #FFFFFF;
+    height: 22px;
+    font-size: 18px;
+    line-height: 22px;
+    margin: 10px 0 auto 0;
+    border-bottom: none;
+}
+
+.links-h a p:link {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.links-h a p:visited {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.links-h a p:hover {
+    color: #6699AA;
+    text-decoration: none;
+}
+
+.links-h a p:active {
+    color: #6699AA;
+    text-decoration: none;
+}
+
+.overlaybox-h {
+    width: 400px;
+    height: 280px;
+    padding: 20px;
+    background-color: #FFFFFF;
+    color: #000000;
+
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    display: block;
+    mix-blend-mode: normal;
+    z-index: 1000
+}
+
+.overlaybox-h p {
+    font-size: 18px;
+    text-align: center;
+    margin: 0 auto 10px auto;
+}
+
+.q-h {
+    width: 280px;
+    height: auto;
+    padding: 15px 10px 10px 10px;
+    border: 1px solid #888888;
+    border-radius: 5px;
+    margin: 10px auto;
+}
+
+.q-h p {
+    text-align: left;
+    font-size: 18px;
+    line-height: 22px;
+}
+
+.overlaybox-h input {
+    width: 320px;
+    height: 30px;
+    color: #333333;
+    background: #FFFFFF;
+    margin: 10px auto 0 auto;
+    display: block;
+    border: 1px solid #888888;
+}
+
+.overlaybox-h button[type="button"] {
+    width: 180px;
+    height: 60px;
+    font-size: 24px;
+    font-family: "Shippori Mincho", serif;
+    color: #FFFFFF;
+    background-color: #AA0000;
+    border: 2px solid;
+    border-radius: 7px;
+    text-align: center;
+    z-index: 100;
+    display: block;
+    margin: 10px auto;
+}
+
+.pr {
+    color: #FFFFFF;
+    background-color: #555555;
+    width: 90%;
+    height: auto;
+    margin: 20px auto 10px auto;
+}
+
+
+
+.blocked {
+    width: 100%;
+    height: auto;
+}
+
+.blocked img {
+    width: 100%;
+}
+
+.pr p {
+    color: #FFFFFF;
+    height: auto;
+    font-size: 14px;
+    line-height: 14px;
+    padding: 10px;
+}
+
+/* ここからメール */
+
+
+.mailbox {
+    color: #333333;
+    background-color: #FFFFFF;
+    width: 100%;
+    height: auto;
+    font-size: 14px;
+    line-height: 28px;
+    margin: 0 0 10px 0;
+
+    padding: 70px 20px 50px 20px;
+    position: relative;
+    background-image: none;
+}
+
+.mailaddress {
+    font-size: 12px;
+    color: #888888;
+    line-height: 20px;
+    margin: 10px 0 0 auto;
+}
+
+.mailtitle {
+    font-size: 20px;
+    padding: 10px 0 0 0;
+    border-bottom: #333333 solid 2px;
+}
+
+.mailbox .text .text1 {
+
+    padding: 0px 10px 10px 0;
+    height: auto;
+    background-image: none;
+    border-bottom: #333333 solid 2px;
+}
+
+.mailbox a:link {
+    color: #0645ad;
+    text-decoration: none;
+}
+
+.mailbox a:visited {
+    color: #551A8B;
+    text-decoration: none;
+}
+
+.mailbox a:hover {
+    color: #0645ad;
+    text-decoration: underline;
+}
+
+.mailbox a:active {
+    color: #0645ad;
+    text-decoration: underline;
+}
+
+
+
+/* ここからユーザーページ */
+
+.userinfo {
+    width: 100%;
+    background-color: #555555;
+    /* position: relative;
+    top: 60px; */
+    padding: 60px 0 20px 0;
+}
+
+.x-profilebox {
+    background-color: #555555;
+    height: auto;
+}
+
+.x-titlebox {
+    width: 100%;
+    height: auto;
+    background-color: #333333;
+    padding: 5px;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.x-portrait {
+    width: 25%;
+    height: auto;
+    display: block;
+    margin: 10px;
+    background: linear-gradient(180deg, rgb(30, 30, 30), rgb(70, 90, 90));
+    border-radius: 10px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.x-portrait img {
+    display: block;
+    width: 100px;
+    height: auto;
+    aspect-ratio: 1/1;
+    border-radius: 50px;
+    overflow: hidden;
+    margin: 10px auto 0 auto;
+}
+
+.x-prof {
+    width: 100%;
+    display: flex;
+}
+
+.x-top {
+    font-size: 24px;
+    padding: 0 20px;
+    height: 70px;
+    line-height: 70px;
+    background: linear-gradient(180deg, rgb(30, 30, 30), rgb(70, 90, 90));
+    border-radius: 10px;
+    margin: 10px 10px;
+    color: #FFFFFF;
+}
+
+
+.x-username {
+    font-size: 24px;
+    padding: 10px;
+
+}
+
+.x-prof table {
+    width: 70%;
+    border: rgb(70, 90, 90) solid 2px;
+    margin: 10px;
+    color: #FFFFFF;
+}
+
+.x-prof table th {
+    width: 20%;
+    border: #FFFFFF solid 1px;
+    background-color: rgb(70, 90, 90);
+    padding: 5px;
+}
+
+.x-prof table td {
+    width: 75%;
+    background-color: #AABBBB;
+    border: rgb(70, 90, 90) solid 1px;
+    color: #000000;
+    margin: 0 auto;
+    padding: 5px;
+}
+
+.x-friend table {
+    width: 90%;
+    border: rgb(70, 90, 90) solid 2px;
+    margin: 10px auto 10px auto;
+}
+
+.x-friend table th {
+    width: 70%;
+    color: #FFFFFF;
+    background-color: rgb(70, 90, 90);
+    padding: 5px;
+    border: rgb(70, 90, 90) solid 1px;
+}
+
+.x-friend table th.s-fr1 {
+    width: 30%;
+}
+
+.x-friend table td {
+    width: 70%;
+    background-color: #AABBBB;
+    border: rgb(70, 90, 90) solid 1px;
+    color: #000000;
+    margin: 0 auto;
+    padding: 5px;
+}
+
+.x-new {
+    width: 90%;
+    background: linear-gradient(180deg, rgb(30, 30, 30), rgb(70, 90, 90));
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px auto 20px;
+}
+
+.x-new a {
+    width: 100%;
+    height: 24px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+
+.x-imgbox {
+    width: 90%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    /* 5列を均等幅で作成 */
+    gap: 16px;
+    /* 行・列の余白 */
+    padding: 10px 0;
+    place-items: center;
+}
+
+.x-img {
+    background-color: #333333;
+    height: 100%;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+}
+
+.x-img img {
+    width: 100%;
+
+}
+
+.postbox {
+    width: 100%;
+    display: flex;
+    height: 32px;
+    margin: 0;
+    padding: 5px 0;
+}
+
+.categorymark {
+    width: 80px;
+    height: 24px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 24px;
+
+    color: #FFFFFF;
+    border-radius: 3px;
+    margin: 0 10px 0 0;
+    font-family: "R-garamond", serif;
+}
+
+.categorymark.b {
+    background-color: #990099;
+}
+
+
+.categorymark.p {
+    background-color: #002288;
+}
+
+.categorymark.e {
+    background-color: #185518;
+    width: 90px;
+}
+
+.reserved {
+    background-color: #ffffff;
+    width: 100px;
+    height: 24px;
+    border-radius: 3px;
+    text-align: center;
+    line-height: 24px;
+}
+
+.postbox a:hover {
+    background-color: #EEEEEE;
+    color: #333333;
+}
+
+/* ここからニュース・Twitter(旧X) */
+
+.newsbox {
+    color: #333333;
+    background-color: #FFFFFF;
+    width: 100%;
+    height: auto;
+    font-size: 14px;
+    line-height: 28px;
+    margin: 0 0 10px 0;
+
+    padding: 70px 20px 50px 20px;
+    position: relative;
+    background-image: none;
+}
+
+.newstitle {
+    font-size: 24px;
+    padding: 10px 0 10px 0;
+    border-bottom: #AAAAAA solid 2px;
+}
+
+.newstag {
+    padding: 5px 10px;
+    background: #335577;
+    color: #FFFFFF;
+    font-weight: 700;
+    width: fit-content;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.newslogo img {
+    width: 200px;
+    height: auto;
+}
+
+.newsimg {
+    height: auto;
+    margin: 0 0 10px 0;
+}
+
+.newsimg img {
+    width: 400px;
+    height: auto;
+}
+
+.newsimg p {
+    color: #888888;
+    font-size: 14px;
+}
+
+.newstext {
+    width: 90%;
+    font-size: 16px;
+}
+
+.newssub {
+    color: #888888;
+    margin: 20px 0 0 0;
+    border-top: #AAAAAA solid 2px;
+    text-align: right;
+}
+
+.newsbox a:link {
+    color: #0645ad;
+    text-decoration: none;
+}
+
+.newsbox a:visited {
+    color: #551A8B;
+    text-decoration: none;
+}
+
+.newsbox a:hover {
+    color: #0645ad;
+    text-decoration: underline;
+}
+
+.newsbox a:active {
+    color: #0645ad;
+    text-decoration: underline;
+}
+
+.tweetbox {
+    width: 100%;
+}
+
+.tweets {
+    width: 60%;
+    height: auto;
+    background-color: #EFEFEF;
+    color: #0F1419;
+    border: #DDDDDD solid 1px;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px auto 0px auto;
+    font-size: 16px;
+    font-family: "Meiryo", sans-serif;
+}
+
+.twi-user {
+    width: 100%;
+    height: 60px;
+    display: flex;
+}
+
+.twi-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-left: 0;
+    margin-right: 10px;
+}
+
+.twi-name {
+    margin-left: 0;
+    line-height: 60px;
+    margin-right: 10px;
+}
+
+.twi-id {
+    margin-left: 0;
+    line-height: 60px;
+    font-size: 12px;
+    color: #888888;
+}
+
+.twi-time {
+    margin-left: auto;
+    line-height: 60px;
+    font-size: 14px;
+    color: #555555;
+}
+
+.twi-icon img {
+    width: 60px;
+    height: 60px;
+}
+
+.twi-post {
+    padding: 10px 0 0 70px;
+}
+
+.twi-res {
+    width: 70%;
+    height: auto;
+    display: flex;
+    margin: 10px 0 0 0;
+    padding: 0 0 0 70px;
+}
+
+.twi-res p {
+    margin: 0 auto 0 0;
+    color: #888888;
+}
+
+
+
+.endbox {
+    width: 100%;
+    height: 1080px;
+    background: #000000;
+    padding: 110px 50px 50px 50px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+}
+
+.end-small {
+    display: block;
+    margin: 0 auto;
+    width: 50px;
+    height: auto;
+
+}
+
+.end-big {
+    display: none;
+    margin: 0 auto;
+    width: 300px;
+    height: auto;
+}

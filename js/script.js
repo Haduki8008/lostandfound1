@@ -1,0 +1,900 @@
+$(function () {
+    $(".categorybox li.A").click(function () {
+        $(".diary").fadeIn(500);
+        $(".pointer1").css("background-color", "#AA0000");
+        $(".pointer2").css("background-color", "#555555");
+        $(".pointer3").css("background-color", "#555555");
+        $(".pointer4").css("background-color", "#555555");
+    });
+});
+
+$(function () {
+    $(".category li.P").click(function () {
+        $(".diary.puzzle").fadeIn(500);
+        $(".diary.blog").fadeOut(500);
+        $(".diary.etc").fadeOut(500);
+        $(".pointer1").css("background-color", "#555555");
+        $(".pointer2").css("background-color", "#153db4");
+        $(".pointer3").css("background-color", "#555555");
+        $(".pointer4").css("background-color", "#555555");
+    });
+});
+
+$(function () {
+    $(".category li.B").click(function () {
+        $(".diary.puzzle").fadeOut(500);
+        $(".diary.blog").fadeIn(500);
+        $(".diary.etc").fadeOut(500);
+        $(".pointer1").css("background-color", "#555555");
+        $(".pointer2").css("background-color", "#555555");
+        $(".pointer3").css("background-color", "#990099");
+        $(".pointer4").css("background-color", "#555555");
+    });
+});
+
+$(function () {
+    $(".category li.E").click(function () {
+        $(".diary.puzzle").fadeOut(500);
+        $(".diary.blog").fadeOut(500);
+        $(".diary.etc").fadeIn(500);
+        $(".pointer1").css("background-color", "#555555");
+        $(".pointer2").css("background-color", "#555555");
+        $(".pointer3").css("background-color", "#555555");
+        $(".pointer4").css("background-color", "#185518");
+    });
+});
+
+$(function () {
+    $(".order").click(function () {
+        $(".order").toggleClass('ordernew')
+        $(".diarybox").toggleClass('ordernew')
+        $(".pointer0").toggleClass('ordernew')
+    });
+});
+
+$(function () {
+    $(".deadend").click(function () {
+        alert("リンクが無効か、変更された可能性があります。他のアクセス方法を試してください");
+    });
+});
+
+$(function () {
+    $(".blocked").click(function () {
+        alert("広告がブロックされました");
+    });
+});
+
+
+// // 値が変更されたときに処理を実行
+// $(".search-input").on('change', function () {
+//     // 選択された値を取得
+//     var selectedVal = $("search-input").val();
+// });
+
+$(function () {
+    $('.search button').click(function () {
+        var $keyword = $('#search').val();
+        $('.append').remove();
+        $('.light').remove();
+        $(".result").fadeIn(100);
+        // 「サンプル」を検索でリンクを表示
+        if ($keyword.toUpperCase() == 'FJNP001054') {
+            $(".result a").attr('href', 'newspaper1.html');
+            $(".result a p").text('切り抜き記事-0318');
+            $(".result").append('<a href="newspaper1.html" class="append"><p>遺留品リスト</p></a>');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword == 'かなみ') {
+            $(".result a").attr('href', 'k-profile.html');
+            $(".result a p").text('かなみ｜プロフィール');
+
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword == '星野二曹') {
+            $(".result a").attr('href', 'hosino-profile.html');
+            $(".result a p").text('星野二曹｜プロフィール');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword.toLowerCase() == 'qandam' || $keyword.toLowerCase() == 'qandam謎解きコンテスト') {
+            $(".result a").attr('href', 'qandam.html');
+            $(".result a p").text('謎解きコンテスト結果発表');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword == '双子島') {
+            $(".result a").attr('href', 'q-interview.html');
+            $(".result a p").text('受賞者メッセージ');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword == '吊り橋のパズル') {
+            $(".result a").attr('href', 'c-bell.html');
+            $(".result a").attr('target', "_blank");
+            $(".result a p").text('チャット履歴');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        // else if ($keyword == 'どうしよう、ここ') {
+        //     $(".result a").attr('href', 'mail-re.html');
+        //     $(".result a p").text('返信履歴');
+        //     $(".result a").fadeIn(0);
+        //     $(".result .none").fadeOut(0);
+        // }
+
+        else if ($keyword == 'コンテスト結果に関するご相談') {
+            $(".result a").attr('href', 'mail-bell.html');
+            $(".result a p").text('メール履歴');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+
+        else if ($keyword == '木の花の開く頃に') {
+            $(".result a").attr('href', 'fax.html');
+            $(".result a p").text('広報誌記事');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword == '富士河口湖' || $keyword == '富士河口湖町') {
+            $(".result a").attr('href', 'newspaper0315.html');
+            $(".result a p").text('新聞切り抜き-0315');
+            $(".result").append('<a href="map.html" class="append"><p>スクリーンショット</p></a>');
+
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword.replace(/\s+/g, "") == '観光ホテル不死身') {
+            $(".result a").attr('href', 'reservation.html');
+            $(".result a p").text('予約票');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword == '桐嶋孝司') {
+            $(".result a").attr('href', 'c-sosuke.html');
+            $(".result a p").text('チャット履歴');
+            $(".result a").attr('target', "_blank");
+            $(".result").append('<a href="mail-newpic.html" class="append"><p>お申込み確認メール</p></a>');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword == 'コーポ涼秋荘') {
+            $(".result a").attr('href', 'shinpou.html');
+            $(".result a p").text('京洛新報Web');
+            $(".result").append('<a href="truth.html" class="append"><p>週刊真相　読者投稿</p></a>');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword == '#週刊真相' || $keyword == '＃週刊真相') {
+            $(".result a").attr('href', 'timeline.html');
+            $(".result a p").text('#週刊真相 のツイートまとめ');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword == '金見荘助') {
+            $(".result a").attr('href', 'obituary.html');
+            $(".result a p").text('新聞記事');
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else if ($keyword.toUpperCase() == 'LIGHT') {
+            $(".result").append('<p class="light">Light</p>');
+            $(".result a").fadeOut(0);
+            $(".result .none").fadeOut(0);
+        }
+
+        else {
+            $(".result a").fadeOut(0);
+            $(".result .none").fadeIn(0);
+        }
+
+    });
+});
+
+$(function () {
+    $(".enter").click(function () {
+        $(".overlay").toggle(500)
+    });
+});
+
+$(function () {
+    $(".enter-h").click(function () {
+        $(".overlay").toggle(500)
+    });
+});
+
+
+$(function () {
+    $('.overlayback').click(function (e) {
+        $('.overlay').toggle(500);
+        $(".overlaybox p").text('管理者パスワードを入力してください');
+        // $('.overlayback').fadeOut(500);
+        // $('.overlaybox').fadeOut(500);
+    });
+});
+
+$(function () {
+    $(".login").click(function () {
+        $(".c-overlay").toggle(500);
+    })
+});
+
+$(function () {
+    $('.c-overlayback').click(function (e) {
+        $('.c-overlay').toggle(500);
+        // $('.overlayback').fadeOut(500);
+        // $('.overlaybox').fadeOut(500);
+    });
+});
+
+$(function () {
+    $(document).click(function (e) {
+        if (!$(e.target).closest('.search').length) {
+            $('.result').fadeOut(100);
+        }
+    });
+});
+
+$(function () {
+    $('.c-overlaybox button').click(function () {
+        var $keyword = $('#c-pass').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === 'LIAR') {
+            alert("このユーザーは既にログイン済みです");
+        }
+
+        else {
+            alert("パスワードが違います");
+        }
+
+    });
+});
+
+$(function () {
+    $('.overlaybox button').click(function () {
+        var $keyword = $('#pass').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === 'LIAR') {
+            window.location.href = 'userpage.html';
+        }
+
+        else {
+            alert("パスワードが違います");
+        }
+
+    });
+});
+
+$(function () {
+    $('.overlaybox-h button').click(function () {
+        var $keyword = $('#pass').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === '知能指数') {
+            window.location.href = 'iq.html';
+        }
+
+        else {
+            $("p.locked-h").text('パスワードが違います');
+        }
+
+    });
+});
+
+$(function () {
+    $(window).on("scroll", function () {
+        // 一番上（位置0）より上のスクロールや微小な動きを除外
+        //   if (currentPos <= 0) {
+        //     $('.top').removeClass('show');
+        //     return;
+        // }
+        if (0 < $(this).scrollTop()) {
+
+            $(".top").addClass('show');
+
+        }
+
+        // else {
+
+        //     $(".top").removeClass('show');
+
+        // }
+
+    })
+});
+
+
+// 各解答欄
+
+
+$(function () {
+    $('.q1 button').click(function () {
+        var $keyword = $('#answer1').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === 'シマネ') {
+            window.location.href = 'shimane.html';
+        }
+
+        else if ($keyword === 'ハワイ') {
+            window.location.href = 'hawaii.html';
+        }
+
+        else {
+            alert("答えが違います");
+        }
+
+    });
+});
+
+$(function () {
+    $('.q2 button').click(function () {
+        var $keyword = $('#answer2').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === 'マホロバ') {
+            window.location.href = 'mahoroba.html';
+        }
+
+        else if ($keyword === 'PROOF') {
+            window.location.href = 'proof.html';
+        }
+
+        else {
+            alert("答えが違います");
+        }
+
+    });
+});
+
+$(function () {
+    $('.q3 button').click(function () {
+        var $keyword = $('#answer3').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === '福岡') {
+            window.location.href = 'fukuoka.html';
+        }
+
+        else if ($keyword === '北海道') {
+            window.location.href = 'hokkaido.html';
+        }
+
+        else {
+            alert("答えが違います");
+        }
+
+    });
+});
+
+$(function () {
+    $('.q4 button').click(function () {
+        var $keyword = $('#answer4').val();
+        function toHiragana(str) {
+            return str.replace(/[\u30a1-\u30f6]/g, (ch) =>
+                String.fromCharCode(ch.charCodeAt(0) - 0x60)
+            );
+        }
+
+        // 「Answer」を入力でリンクに遷移
+        if (toHiragana($keyword) === 'まーかー') {
+            window.location.href = 'marker.html';
+        }
+
+        else if (toHiragana($keyword) === 'さいかい') {
+            window.location.href = 'saikai.html';
+        }
+
+        else {
+            alert("答えが違います");
+        }
+
+    });
+});
+
+
+
+$(function () {
+    $(".backimg").draggable({
+        containment: [-200, 220, 600, 510],
+        scroll: false,
+        stop: function (event, ui) {
+
+            var posX = ui.position.left;
+            var posY = ui.position.top;
+
+            if (-950 < posX && posX <= -810) {
+                $('img.moon').attr('src', 'images/moon_c2.jpg');
+                $('.q5').removeClass('fullmoon');
+                $('.q5').removeClass('newmoon');
+            }
+            else if (-810 < posX && posX <= -690) {
+                $('img.moon').attr('src', 'images/moon_h2.jpg');
+                $('.q5').removeClass('fullmoon');
+                $('.q5').removeClass('newmoon');
+            }
+            else if (-690 < posX && posX <= -620) {
+                $('img.moon').attr('src', 'images/moon_f.jpg');
+                $('.q5').addClass('fullmoon');
+                $('.q5').removeClass('newmoon');
+            }
+            else if (-620 < posX && posX <= -500) {
+                $('img.moon').attr('src', 'images/moon_h1.jpg');
+                $('.q5').removeClass('fullmoon');
+                $('.q5').removeClass('newmoon');
+            }
+            else if (-500 < posX && posX <= -360) {
+                $('img.moon').attr('src', 'images/moon_c1.jpg');
+                $('.q5').removeClass('fullmoon');
+                $('.q5').removeClass('newmoon');
+            }
+            else {
+                $('img.moon').attr('src', 'images/moon_n.jpg');
+                $('.q5').removeClass('fullmoon');
+                $('.q5').addClass('newmoon');
+            }
+        }
+    });
+});
+
+$(function () {
+    $(".earthimg").draggable({
+        containment: [550, 1200, 850, 1200],
+        scroll: false,
+        stop: function (event, ui) {
+
+            var posX = ui.position.left;
+            var posY = ui.position.top;
+
+            if (-282 < posX && posX <= -115) {
+                $('.moonshadow').css({ position: 'absolute', left: '-160px' });
+                $('.q5').removeClass('eclipse');
+            }
+            else if (-115 < posX && posX <= -45) {
+                $('.moonshadow').css({ position: 'absolute', left: '-80px' });
+                $('.q5').removeClass('eclipse');
+            }
+            else if (-45 < posX && posX <= -15) {
+                $('.moonshadow').css({ position: 'absolute', left: '0px' });
+                $('.q5').addClass('eclipse');
+            }
+            else {
+                $('.moonshadow').css({ position: 'absolute', left: '80px' });
+                $('.q5').removeClass('eclipse');
+            }
+        }
+    });
+});
+
+$(function () {
+    $('.q5 button').click(function () {
+        var $keyword = $('#answer5').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === 'newmoon' && $('.q5').hasClass('newmoon')) {
+            window.location.href = 'newmoon.html';
+        }
+
+        else if ($keyword === 'eclipse' && $('.q5').hasClass('fullmoon') && $('.q5').hasClass('eclipse')) {
+            window.location.href = 'eclipse.html';
+        }
+
+        else {
+            alert("答えが違います");
+        }
+
+    });
+});
+
+$(function () {
+    $('.q6 button').click(function () {
+        var $keyword = $('#answer6').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === 'つきみ') {
+            window.location.href = 'tsukimi.html';
+        }
+
+        else if ($keyword === 'つづみ') {
+            window.location.href = 'tsudumi.html';
+        }
+
+        else {
+            alert("答えが違います");
+        }
+
+    });
+});
+
+
+// Q7用、リロード検知
+
+document.addEventListener('DOMContentLoaded', function () {
+    var perfEntries = performance.getEntriesByType("navigation");
+    perfEntries.forEach(function (pe) {
+        if (pe.type === 'reload') {
+            // 再読み込みだった場合の処理
+            $('.q71 img').attr('src', 'images/q7-1a1.jpg');
+            $('.q72 img').attr('src', 'images/q7-1a2.jpg');
+            $('.q73 img').attr('src', 'images/q7-1a3.jpg');
+            $('.credit7').fadeOut(0);
+
+        } else if (pe.type === 'navigate') {
+            // リンクやURL直接入力などでページが読み込まれた場合の処理
+        } else if (pe.type === 'back_forward') {
+            // ブラウザの戻る、進むボタンによってページが読み込まれた場合の処理
+        } else if (pe.type === 'prerender') {
+            // rel="prerender"を使って事前にページが読み込まれた場合の処理
+        }
+    });
+});
+
+$(function () {
+    $('.q7 button').click(function () {
+        var $keyword = $('#answer7').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === 'CHAIR') {
+            window.location.href = 'chair.html';
+        }
+
+        else if ($keyword === 'ARMCHAIR') {
+            window.location.href = 'armchair.html';
+        }
+
+        else {
+            alert("答えが違います");
+        }
+
+    });
+});
+
+$(function () {
+    $('.q8 button').click(function () {
+        var $keyword = $('#answer8').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === '火村') {
+            window.location.href = 'himura.html';
+        }
+
+        else if ($keyword === '金見') {
+            window.location.href = 'kanami.html';
+        }
+
+        else if ($keyword === '桐嶋') {
+            alert('彼は本当に死んでいますか？');
+        }
+
+        else {
+            alert("答えが違います");
+        }
+
+    });
+});
+
+// Q9用、放置検知
+
+// 1分間（60,000ミリ秒）
+const IDLE_TIMEOUT = 30000;
+let idleTimer = null;
+
+// 放置されたときに実行する処理
+function onIdle() {
+    $('.timer img').attr('src', 'images/q9b.jpg');
+    $('.visible-a').fadeIn(200);
+    $('.visible-b').fadeOut(0);
+}
+
+// タイマーをリセットする関数
+function resetIdleTimer() {
+    // 既存のタイマーがあればクリア
+    if (idleTimer) {
+        clearTimeout(idleTimer);
+    }
+    // 新しいタイマーを設定
+    idleTimer = setTimeout(onIdle, IDLE_TIMEOUT);
+}
+
+// 監視する操作イベントの一覧
+const activityEvents = [
+    'mousedown', // マウスクリック
+    'mousemove', // マウス移動
+    'keypress',  // キーボード入力
+    'scroll',    // スクロール
+    'touchstart' // スマホでのタップ
+];
+
+// 各イベントにリスナーを登録
+activityEvents.forEach(eventType => {
+    window.addEventListener(eventType, resetIdleTimer, { passive: true });
+});
+
+// 初回読み込み時にタイマーを開始
+resetIdleTimer();
+
+$(function () {
+    $('.q9 button').click(function () {
+        var $keyword = $('#answer9').val();
+
+        // 「Answer」を入力でリンクに遷移
+        if ($keyword === 'DISCOVER') {
+            window.location.href = 'discover.html';
+        }
+
+        else if ($keyword === 'DECIPHER') {
+            window.location.href = 'decipher.html';
+        }
+
+        else {
+            alert("答えが違います");
+        }
+
+    });
+});
+
+// $(function () {
+//     $(".light").click(function () {
+//         $('.spothidden').css("opacity", 0);
+//         $('.dashboard img').css("opacity", 1);
+//     });
+// });
+
+$(document).on('click', '.light', function () {
+    // 処理
+    $('.spothidden').css("opacity", 0);
+    $('.dashboard img').css("opacity", 1);
+});
+
+// Password表示
+
+"use strict";
+const spot = document.querySelector(".spotlight");
+
+document.addEventListener("mousemove", (event) => {
+    // .spotlight 要素の画面上の位置を取得
+    const rect = spot.getBoundingClientRect();
+
+    // マウス位置から要素の左上位置を引き算する
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+
+    spot.style.setProperty("--x", `${x}px`);
+    spot.style.setProperty("--y", `${y}px`);
+});
+
+$(function () {
+    $(".endbox .end-small").click(function () {
+        $(".endbox .end-small").toggle(0);
+        $(".endbox .end-big").delay(500).toggle(500);
+    })
+});
+
+$(function () {
+    $(".endbox .end-big").click(function () {
+        $(".endbox .end-big").toggle(0);
+        $(".endbox .end-small").delay(500).toggle(500);
+    })
+});
+
+
+// ここからチャット欄
+
+$(function () {
+    $(".inview").on("inview", function (event, isInView) {
+        if (isInView) {
+            $(this).stop().addClass("is-show");
+        }
+    });
+});
+
+$(function () {
+    var path = location.pathname;
+
+    if (path.endsWith('/discover.html')) {
+        alert("チャットが更新されました");
+        $(".threadselect #select2").addClass('show')
+    }
+});
+
+
+
+$(function () {
+    $("#select1").click(function () {
+        $(".chatbox .thread1").fadeIn(500);
+        $(".chatbox .thread2").fadeOut(500);
+        $(".chatbox .thread3").fadeOut(500);
+        $(".chatbox .thread4").fadeOut(500);
+        $(".chatbox .thread5").fadeOut(500);
+        $(".chatbox .thread6").fadeOut(500);
+        $(".chatbox .thread7").fadeOut(500);
+        $(".chatbox .thread8").fadeOut(500);
+        $(".chatbox .thread9").fadeOut(500);
+        $(".chatbox .thread10").fadeOut(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(1)").css("background-color", "#FF0000");
+    });
+});
+
+$(function () {
+    $("#select2").click(function () {
+        $(".chatbox .thread1").fadeOut(500);
+        $(".chatbox .thread2").fadeIn(500);
+        $(".chatbox .thread3").fadeOut(500);
+        $(".chatbox .thread4").fadeOut(500);
+        $(".chatbox .thread5").fadeOut(500);
+        $(".chatbox .thread6").fadeOut(500);
+        $(".chatbox .thread7").fadeOut(500);
+        $(".chatbox .thread8").fadeOut(500);
+        $(".chatbox .thread9").fadeOut(500);
+        $(".chatbox .thread10").fadeOut(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(2)").css("background-color", "#FF0055");
+    });
+});
+
+$(function () {
+    $("#select3").click(function () {
+        $(".chatbox .thread1").fadeOut(500);
+        $(".chatbox .thread2").fadeOut(500);
+        $(".chatbox .thread3").fadeIn(500);
+        $(".chatbox .thread4").fadeOut(500);
+        $(".chatbox .thread5").fadeOut(500);
+        $(".chatbox .thread6").fadeOut(500);
+        $(".chatbox .thread7").fadeOut(500);
+        $(".chatbox .thread8").fadeOut(500);
+        $(".chatbox .thread9").fadeOut(500);
+        $(".chatbox .thread10").fadeOut(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(3)").css("background-color", "#FF0088");
+    });
+});
+
+$(function () {
+    $("#select4").click(function () {
+        $(".chatbox .thread1").fadeOut(500);
+        $(".chatbox .thread2").fadeOut(500);
+        $(".chatbox .thread3").fadeOut(500);
+        $(".chatbox .thread4").fadeIn(500);
+        $(".chatbox .thread5").fadeOut(500);
+        $(".chatbox .thread6").fadeOut(500);
+        $(".chatbox .thread7").fadeOut(500);
+        $(".chatbox .thread8").fadeOut(500);
+        $(".chatbox .thread9").fadeOut(500);
+        $(".chatbox .thread10").fadeOut(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(4)").css("background-color", "#FF55FF");
+    });
+});
+
+$(function () {
+    $("#select5").click(function () {
+        $(".chatbox .thread1").fadeOut(500);
+        $(".chatbox .thread2").fadeOut(500);
+        $(".chatbox .thread3").fadeOut(500);
+        $(".chatbox .thread4").fadeOut(500);
+        $(".chatbox .thread5").fadeIn(500);
+        $(".chatbox .thread6").fadeOut(500);
+        $(".chatbox .thread7").fadeOut(500);
+        $(".chatbox .thread8").fadeOut(500);
+        $(".chatbox .thread9").fadeOut(500);
+        $(".chatbox .thread10").fadeOut(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(5)").css("background-color", "#AA00FF");
+    });
+});
+
+$(function () {
+    $("#select6").click(function () {
+        $(".chatbox .thread1").fadeOut(500);
+        $(".chatbox .thread2").fadeOut(500);
+        $(".chatbox .thread3").fadeOut(500);
+        $(".chatbox .thread4").fadeOut(500);
+        $(".chatbox .thread5").fadeOut(500);
+        $(".chatbox .thread6").fadeIn(500);
+        $(".chatbox .thread7").fadeOut(500);
+        $(".chatbox .thread8").fadeOut(500);
+        $(".chatbox .thread9").fadeOut(500);
+        $(".chatbox .thread10").fadeOut(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(6)").css("background-color", "#8800FF");
+    });
+});
+
+$(function () {
+    $("#select7").click(function () {
+        $(".chatbox .thread1").fadeOut(500);
+        $(".chatbox .thread2").fadeOut(500);
+        $(".chatbox .thread3").fadeOut(500);
+        $(".chatbox .thread4").fadeOut(500);
+        $(".chatbox .thread5").fadeOut(500);
+        $(".chatbox .thread6").fadeOut(500);
+        $(".chatbox .thread7").fadeIn(500);
+        $(".chatbox .thread8").fadeOut(500);
+        $(".chatbox .thread9").fadeOut(500);
+        $(".chatbox .thread10").fadeOut(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(7)").css("background-color", "#5500FF");
+    });
+});
+
+$(function () {
+    $("#select8").click(function () {
+        $(".chatbox .thread1").fadeOut(500);
+        $(".chatbox .thread2").fadeOut(500);
+        $(".chatbox .thread3").fadeOut(500);
+        $(".chatbox .thread4").fadeOut(500);
+        $(".chatbox .thread5").fadeOut(500);
+        $(".chatbox .thread6").fadeOut(500);
+        $(".chatbox .thread7").fadeOut(500);
+        $(".chatbox .thread8").fadeIn(500);
+        $(".chatbox .thread9").fadeOut(500);
+        $(".chatbox .thread10").fadeOut(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(8)").css("background-color", "#2200FF");
+    });
+});
+
+$(function () {
+    $("#select9").click(function () {
+        $(".chatbox .thread1").fadeOut(500);
+        $(".chatbox .thread2").fadeOut(500);
+        $(".chatbox .thread3").fadeOut(500);
+        $(".chatbox .thread4").fadeOut(500);
+        $(".chatbox .thread5").fadeOut(500);
+        $(".chatbox .thread6").fadeOut(500);
+        $(".chatbox .thread7").fadeOut(500);
+        $(".chatbox .thread8").fadeOut(500);
+        $(".chatbox .thread9").fadeIn(500);
+        $(".chatbox .thread10").fadeOut(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(9)").css("background-color", "#0000FF");
+    });
+});
+
+$(function () {
+    $("#select10").click(function () {
+        $(".chatbox .thread1").fadeOut(500);
+        $(".chatbox .thread2").fadeOut(500);
+        $(".chatbox .thread3").fadeOut(500);
+        $(".chatbox .thread4").fadeOut(500);
+        $(".chatbox .thread5").fadeOut(500);
+        $(".chatbox .thread6").fadeOut(500);
+        $(".chatbox .thread7").fadeOut(500);
+        $(".chatbox .thread8").fadeOut(500);
+        $(".chatbox .thread9").fadeOut(500);
+        $(".chatbox .thread10").fadeIn(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(10)").css("background-color", "#0055FF");
+    });
+});
+
+
+$(function () {
+    $(".login").click(function () {
+        $(".c-overlay").fadeIn(500);
+    })
+});
+
+// $(function () {
+//     $('#draggable').on('dragstart', function (e) {
+//         e.preventDefault(); // ブラウザ標準のドラッグを阻止
+//     });
+// });

@@ -1,0 +1,1878 @@
+<!DOCTYPE html>
+<html lang="jp">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <title>パズル・謎解き掲示板</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Shippori+Mincho&display=swap"
+        rel="stylesheet">
+
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/protonet-jquery.inview/1.1.2/jquery.inview.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <div class="chattitle">
+            パズル・謎解き掲示板　<span style="font-size: 14px;">ルームマスター:K</span>
+        </div>
+        <div class="login">
+            ログイン
+        </div>
+    </header>
+    <main>
+        <div class="rules">
+            <p class="midashi">掲示板へようこそ！</p>
+            ・この掲示板は、入室不要で誰でも閲覧可能です！<br>
+            ・ルームマスターが「入室」すると自動でルームが開設されます。<br>
+            ・ルームでの発言には「入室」が必要です。<br>
+            　誰かが入室した際、ルームメンバーに通知されます。<br>
+            ・同一ユーザーによる同時ログインはできません。
+        </div>
+        <div class="threadselect">
+            <div class="select" id="select1">1
+            </div>
+            <div class="select" id="select2">2
+            </div>
+            <div class="select" id="select3">3
+            </div>
+            <div class="select" id="select4">4
+            </div>
+            <div class="select" id="select5">5
+            </div>
+            <div class="select" id="select6">6
+            </div>
+            <div class="select" id="select7">7
+            </div>
+            <div class="select" id="select8">8
+            </div>
+            <div class="select" id="select9">9
+            </div>
+            <div class="select" id="select10">10
+            </div>
+            <div class="select" id="selectA">A
+            </div>
+        </div>
+        <div class="chatbox">
+            <div class="chatline"></div>
+            <div class="thread1">
+                <div class="newuser inview">
+                    U.N.応援団が入室しました
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        誰かいますか？何これ⁉
+                    </p>
+                </div>
+                <div class="newuser inview">
+                    bellが入室しました
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        今ブログ見ました。いつ復活してたんですか？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        分かんないっすね。気付いたら復活してました。<br>
+                        この掲示板は生きてたんでチャット飛ばしてます。
+                    </p>
+                </div>
+                <div class="newuser inview">
+                    河見なみが入室しました
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        懐かしいなあ……記事も全部残ってるんですか？<br>
+                        急に更新止まって心配でしたけど……。
+                    </p>
+                </div>
+                <div class="newuser inview">
+                    U.N.応援団が入室しました
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        リニューアル前の記事は消えてるのかな？<br>
+                        リンク切れてるだけかも。
+                    </p>
+                </div>
+                <div class="newuser inview">
+                    221Bが入室しました
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        久しぶり　Kさんは元気かな？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        どうなんでしょう。再開したってことは元気なんですかね？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        最終更新は2026年の3月…ですか。記事は4月から、年明けの3月まで。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        でも開放されたのは多分ここ最近っすよ。<br>
+                        答えを入れたら隠しページに行けましたよね？とりあえず解き直してみます？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        あれ、問題、前と変わってません？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        前のことだから覚えてないなあ
+                        とりあえず各自解いてみようか
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        じゃあ解き終わったらチャットに集合で！<br>
+                    </p>
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+            <div class="thread2">
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        全クリ！！！<br>
+                        <img src="">
+                        なんか怖いの出てきたけど何これ!?
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        こんなの前はなかったですよね？<br>
+                        なんとなく、正解なのか不安になるような……。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        そうでしたっけ？<br>
+                        昔解いた謎って覚えてないもんですね。
+                    </p>
+                </div>
+
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        なみちゃんも解けたか。<br>
+                        まあ趣味でいっぱい謎解きとかやったし、<br>
+                        いちいち覚えてないもんね。
+                    </p>
+                </div>
+
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        っていうか俺たち紛らわしいな。
+                    </p>
+                </div>
+
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        これでよし。
+                    </p>
+                </div>
+
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        雑すぎない？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        まあ区別がつけば問題無いでしょう
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        ブログ、試しに検索かけたら変なのが出てきました。<br>
+                        <img src="">
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        え、何、怖い。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        これあれじゃない？最近流行ってる探索系サイトみたいな。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        AGC？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        ATP？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        AKB
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        AED！
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        全部違う。後半もうボケに行ったでしょ。<br>
+                        ARG。一見普通っぽいサイトをあちこち調べて、<br>
+                        だいたいは組織の闇を見つけ出すアレ。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        定石だとページから怪しいワードを拾って、<br>
+                        検索すると新しい情報が出てくる、って感じだったかと。<br>
+                        で、謎の答えのページにキーワードがあると見て検索したら、<br>
+                        さっきのが出てきたんです。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        プロじゃん。よくさっきATPとか言えたな。<br>
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        じゃあ次はワード探せばいいってことっすか？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        名前とか、聞いたことない言葉とかを探すのがセオリーですかね？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        ちょっと探してみようか。Kさんも面白そうなことするねえ。<br>
+                    </p>
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+            <div class="thread3">
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        星野さんって誰です？
+                    </p>
+                </div>
+
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        そっか、なみちゃん知らないんだ。<br>
+                        ブログリニューアルしてからは来てないもんね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        かなみさんと仲が良かった男性です。<br>
+                        同じ京都出身だったとかで、<br>
+                        前のブログの時はちょこちょこ絡んだりしてました。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        結構変わった名前ですね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        あ、これ回文ね。「HOSINONISOH」逆さにしても読める。二つの意味で。<br>
+                        西尾維新ファンだったからあの人。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        ここのみんなは大体元ネタあるよね　僕はホームズだし
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        私は十角館です。<br>
+                        でもかなみさんとややこしいから知ってたらこの名前にしてなかったな…。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        あ、やっぱりそうなんですね。元ネタないの私だけかあ。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        まあミステリファン同士ならやるよね。<br>
+                        この令和の世に「そして誰もいなくなった」のオマージュがいくつあることか。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        それで、その星野さんっすけど。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        そうでした。オフ会には来てなかったですよね？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        星野さんも行くかなと思ったんだけどね　Kさんと仲良かったでしょ？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        ちょっと色々あって、少し前から疎遠だったんすよね…。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        <img src="images/detected.jpg">
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        コンニチハ
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        え、誰
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        荒らし？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        荒ラシデハナイ<br>
+                        君タチニ情報ヲ授ケニキタ
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        だいたいどうやって来たのよ。あたし達は元からブログ知ってたけど、<br>
+                        このブログ、そんな有名でもないでしょ。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        情報？何かな
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        <a href=""></a>
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        スパム？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        ネット上デ、トアル身元不明死体ニツイテ発信ガアッタ<br>
+                        私ハソコカラ、コノ場所ニ辿リツイタ
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        身元不明死体？<br>
+                        グロ画像とかやめて？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        安心シロ。公開情報ハ三ツ。<br>
+                        ・当時ノ新聞記事<br>
+                        ・遺留品リスト<br>
+                        ・遺留品ノ写真<br>
+                        コレダケダッタ。ソノ中ニアッタノガ、コレダ。<br>
+                        <img src="">
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        これ、ブログの写真と同じ…え、でも、なんで？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        遺留品の腕時計を、なんでかなみさんが？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        …二人に何があったのか、調べた方が良さそうだね
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        「QandAm」で検索してください。<br>
+                        多分、だいたいのことはそこからわかるはずです。
+                    </p>
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+            <div class="thread4">
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        そんな話あったの？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        あったよ。って言ってもあたしは弟から又聞きだったけどね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        こんな言いづらい話、わざわざここでしないっすよ。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        それもそうですね。<br>
+                        で、これがブログ開始前、3/12くらいのチャット、と……かなみさんからはその後何かあったんですか？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        それが全くなし。実は一回オフ会で軽く聞いてみたんだけどはぐらかされちゃった。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        少なくとも、私の記憶では最優秀賞のままでしたね。<br>
+                        そのうち「QandAm」も更新終了しちゃって、うやむやになっちゃいました。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        星野トイウ人ハ、今ハ？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        ああ、ネットじゃ珍しくもないんだけどさ。<br>
+                        失踪してるよ。このブログが始まる前、3月にね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        失踪。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        もっとも、ネット上じゃ音信不通もアカウント削除もザラだし、明確にいつからってわけじゃないけどね<br>
+                        ブログ移行のころ…3月の半ばごろにはいなくなってたんじゃないかな
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        3月半ば…あの、匿名さんが貼ってくれた新聞では、死体が発見されたのは3/15でしたよね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        まさか、星野さんが…？
+                    </p>
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+            <div class="thread5">
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        この映像の人…多分、遺留品と服装一緒っすね。<br>
+                        音声からしてスマホで撮った動画みたいっすけど。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        ファイル名からして、撮影されたのは3月14日…そのあとの「fri」は金曜日、ですか？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        …え、でもおかしくない？ブログだと3/20が土曜日でしょ？14は日曜じゃん？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        恐ラクハ、ブログリニューアル直前ノ3月
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        なるほど、前の年ですか。<br>
+                        あと、何か…後ろで聞こえますね。防災無線かな？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        でも、よく聞くチャイムとかとは違いますね。<br>
+                        地域とかで違うんでしたっけ。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        聴いたことない…音声検索ってできるんすかね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        この曲なら知ってるよ
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        マジっすか？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        曲名は確か、<br>
+                        「木の花が開く頃に」だね
+                    </p>
+                </div>
+                <div class="newuser inview">
+                    U.N.応援団が退室しました
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+
+            <div class="thread6">
+                <div class="newuser inview">
+                    U.N.応援団が入室しました
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        ごめんなさい一瞬抜けてたっす。<br>
+                        そうすけ？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        誰ですか荘助。ここで新キャラですか？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        「桐嶋孝司」=「星野二曹」？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        でしょうね。<br>
+                        で、高校の友人である荘助と感動の…感動の？再会。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        いや怖いけど。なんでこんな瞬時に部屋来れるんだ。<br>
+                        それと契約情報とか出していいんすか。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        あとは、死体からモルヒネが検出、ですか。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        モルヒネってなんだっけ？毒？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        まあ毒ではありますけど、元々は薬です。鎮痛剤とかに使われてるんじゃないかと。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        「モルヒネ」デ検索
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        あったよ。なんでよ。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        これも、この事件に関係が？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        221Bさん山梨でしたよね？この事件知ってますか？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        どうだろう…ずいぶん前のことだし、わからないな<br>
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        っていうか、こんな情報までなんで残してるんすかね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        「コーポ涼秋荘」、情報出ました。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        何か重要なのはあったかな？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        はい。住人が一人、死体で見つかったそうです。
+                    </p>
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+
+            <div class="thread7">
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        金見、荘助さん…
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        かなみさんの本名だろうね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        あの死体、星野さんじゃなくてかなみさんなんすか⁉︎
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        …うん？あれ、おかしくないですか？<br>
+                        死体は2014年3月に見つかってるんですよね？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        じゃあ、私たちが8月に会ったかなみさんって、誰なんですか？
+                    </p>
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+
+            <div class="thread8">
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        2014年？<br>
+                        2025年、デハナク？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        えっ、何が…？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        あ？あ、そういうこと。
+                        この日付と曜日、2014年と2025年で同じなんだ。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        あ
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        ほんとだ。<br>
+                        私たちは以前からブログを見てましたけど、匿名さんは違いますもんね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        そっちからしたら、「2025年4月から2026年3月までのブログ」だと勘違いしてたってことね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        むしろその勘違いを誘発するために、あえて日付と曜日しか書かれていないデザインだったんだろうね
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        わざわざ2026年の今再公開したのもそういうことっすか？何のために？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        違いました。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        違ウトハ？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        違ったんです。答えが全部。<br>
+                        もしかしてと思って、1問目から見直してみたんです。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        1問目。円町から、十条まで。<br>
+                        その中に一つ、2014年にはまだなかった駅が混ざってました。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        え？でもそれだと<br>
+                        答え、出ますね。違う答えが。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        答えは「次の行き先」。だとすれば、2問目の「私たちの言葉で」の意味も変わってきます。<br>
+                        ただのルビじゃなくて、「この方向で読め」ってこと、ですよね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        まさかとは思うけど、これ全部、2014年時点だと違う答えが出るようになってる？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        3問目は「桂川」の駅名がヒントでした。「けいせん」駅だと思ってましたけど、一つ引っかかったんです。<br>
+                        「馴染みのある駅名が聞こえた」って言ってましたよね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        そっか。その表現だと、読みも「かつらがわ」でないとおかしいっすね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        探してみたらありました。2014年には存在した「かつらがわ」駅がもう一つ。<br>
+                        晴れが強調されていたのもヒントだったんですね。2014年の七夕、晴れの「桂川駅」はそこだけでした。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        4問目は分かったよ。2014年と今とじゃ、祝日は全然違う。<br>
+                        なんなら新しくできたものだってある。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        5問目は当時のことを思い出せばすぐですね。<br>
+                        2014年10月8日、全国で皆既月食が見られたんです。<br>
+                        英語だと、ちょうど7文字になるはずです。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        月食って確か、太陽、地球、月が一直線に…でしたっけ？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        6問目は…これ、違う要素あります？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        2問目の派生ですね。2問目の行き先はハワイでしたが、7問目のコラージュには島根にあるはずの出雲駅の写真が入ってます。<br>
+                        ここまでの旅で一回は出雲に行っているとすれば、消去法でこの回でしょう。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        このパズルが出題されたのが出雲か出雲以外かでは、明確に違う点が出てきます。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        他もそうだけど、解いた後の隠しページもヒントなのか。こっちだと「稲成神社」って書くのね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        次の問題は？答えのページが一つだけ変だったのも関係あるんすかね？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        多分だけど、あの問題だけは「2014年の正解」を出せたんだろうね
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        はい。他の問題とは逆です。最新の情報に更新すると、ルールが最初のコラージュにも使えるんです。<br>
+                        ページの右下に、ずっとヒントがありました。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        2014年の答えを出すと、文章の方に飛ぶってこと？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        多分、どちらも正解ではあるんでしょうね。<br>
+                        2014(15)年の正解→手記<br>
+                        2025(26)年の正解→写真<br>
+                        こういう風になっていたんでしょう。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        で、2015年、年明け最初の問題ですけど…。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        調べたよ　この日、山梨は晴れだった<br>
+                        この四人の中に嘘つきはいない
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        つまり、嘘つきは5人目ですね。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        9問目は…言わずもがな、ですね。<br>
+                        並び替える文字が違うんだから、答えも当然別になる。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        多分…答えを入れると、情報が出てくるはずです。
+                    </p>
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+
+            <div class="thread9">
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        これを書いたのって…
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        桐嶋孝司だね。多分。<br>
+                        でもこれ4月からずっと書かれてるけど。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        あの映像が撮られたのはブログ開始直前の3月、ということは。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        ちょっと思いついたんすけど。<br>
+                        身元判明ニュースでは、遺体の身元が「パスポート」からわかったって書いてました。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        書いてましたね。<br>
+                        かなみさんには親族がいませんでしたし、彼を見つけたという友人の発言だけでは弱いと判断したんでしょう。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        財布には「身分証一式」があったのに、警察はパスポートが出るまで身元を特定できなかった。<br>
+                        おそらく、財布の身分証には顔写真がなかったからっす。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        ちょっと待ってください。でもかなみさんは、運転免許を持ってないとおかしいのでは？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        その通りっす。ブログでも車に乗ってる様子が書かれてたっすから。<br>
+                        じゃあ、あれは本当にかなみさんだったんすかね？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        それにオフ会の時、かなみさんはお酒飲んでませんでしたよね。禁酒中、とか言って。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        自分で運転するから…？ということは…
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        盗作騒ぎの時、「かなみ」さんからは何のアクションもなかった。<br>
+                        興味がないだけかと思いましたけど、本当は「もういなかったから」じゃないっすか？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        だとしたら、私が相談を持ちかけたのって…
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        桐嶋孝司ご本人、っすね。<br>
+                        本物のかなみさんは、映像が撮られた3/14にすでに殺されていた。<br>
+                        そして俺たちの前では、ブログとアイデアを奪った桐嶋孝司が最初から入れ替わっていた。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        では、桐嶋さんは今どこに？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        この先を見れば分かるはずっす。でも正直、
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        生きているかは怪しいっすね。
+                    </p>
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+
+            <div class="thread10">
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kawaminami.jpg">
+                        <p class="name">河見なみ</p>
+                    </div>
+                    <p class="text1">
+                        2014年の、12月…
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        やっぱり、亡くなってたんすね。<br>
+                        予約投稿と自動更新サービスで、まさかとは思ってたんすけど。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        では、桐嶋さんはここまで大掛かりなトリックを仕掛けておきながら、最後は自ら命を絶ったと？<br>
+                        11年も時間をずらしたのは、「当時を知る人物」だけが辿り着けるようにと？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/noname.jpg">
+                        <p class="name">匿名希望</p>
+                    </div>
+                    <p class="text1">
+                        何ノタメニ？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        完全犯罪の計画と完遂はまた別の話っす。<br>
+                        まあ自ら死を選ぶ理由なんて正確に分かるもんじゃないっすけど。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        1年間、自分が殺した人のふりをするんすよ？<br>
+                        殺した人の真似をして、殺した人の友達と会って、殺した人の作品を奪って、<br>
+                        そのたびに、殺した人を思い出さないといけない。<br>
+                        気も狂うと思いますよ。そんなの。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        …ところで、221Bさんいます？さっきから静かなような。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        ちょっと待った
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        あ、生きてた。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        死んでないよ　ちょっと手が離せなかっただけで
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        お仕事ですか？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        いや、現地に行ってきたんだ
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen2.jpg">
+                        <p class="name">U.N.応援団の姉</p>
+                    </div>
+                    <p class="text1">
+                        え、現地って、発見現場⁉︎
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        うん　同じ山梨でも結構かかった　正確な場所は分からなかったから、正直収穫はなかったけどね<br>
+                        少なくとも、電車はないから車でしかいけない　それと、地形的にはそこまで見通しが悪いわけじゃなかった<br>
+                        隠されたりしない限り、死体があったらすぐ見つかりそうだよ<br>
+                        それともう一つ、こっちの方が重要だ　帰りに図書館で調べたんだけど
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/221b.jpg">
+                        <p class="name">221B</p>
+                    </div>
+                    <p class="text1">
+                        2014年3月15日前後のこっちの新聞、全部見たんだ<br>
+                        若い男性の死体が見つかったなんて記事、なかった
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        えっ？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        私からも一つ。これを見てください。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        これ、まさか、例の配布元？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        はい。そしてここにはこう書かれています。<br>
+                        「見つかった遺体は2026年12月現在も、身元が分かっていません」<br>
+                        警察がすでに身元を特定して報道までされているのに、なぜ身元が分かっていないんでしょうか？
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        まだ解けていない謎があります。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/unowen.jpg">
+                        <p class="name">U.N.応援団</p>
+                    </div>
+                    <p class="text1">
+                        え、でももうブログの方に情報はないんじゃないっすか。<br>
+                        ページ番号は最後まで着いちゃいましたし。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        はい。つまりこういうことです。<br>「必要な情報は出揃った」
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">bell</p>
+                    </div>
+                    <p class="text1">
+                        それでは、解決編を始めましょう。
+                    </p>
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+
+
+    </main>
+
+    <div class="c-overlay">
+        <div class="c-overlayback">
+        </div>
+        <div class="c-overlaybox">
+            <p>ログインにはパスワードが必要です</p>
+            <p class="sub">ユーザー名: <span style="font-size: 24px;">K</span></p>
+            <p class="sub">パスワード:</p>
+            <form action="" method="get" onsubmit="return false;">
+                <input type="text" id="c-pass" placeholder="パスワードを入力">
+                <button type="button" value="search">ログイン</button>
+        </div>
+    </div>
+
+    <footer>
+        <p class="c-footer">
+            最終更新：2026年3月20日<br>
+            このWebサイトの内容はフィクションです。実在の人物・団体とは一切関係がありません。
+        </p>
+    </footer>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="jp">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <title>荘助 さんとのチャットルーム</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Shippori+Mincho&display=swap"
+        rel="stylesheet">
+
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="js/script.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <div class="chattitle">
+            個人チャット｜荘助
+        </div>
+        <div class="login">
+            ログイン
+        </div>
+    </header>
+    <main>
+        <div class="rules">
+            <p class="midashi">掲示板へようこそ！</p>
+            ・この掲示板は、入室不要で誰でも閲覧可能です！<br>
+            ・ルームマスターが「入室」すると自動でルームが開設されます。<br>
+            ・ルームでの発言には「入室」が必要です。<br>
+            　誰かが入室した際、ルームメンバーに通知されます。<br>
+            ・同一ユーザーによる同時ログインはできません。
+        </div>
+        <div class="threadselect">
+            <div class="select" id="select1">1
+            </div>
+        </div>
+        <div class="chatbox">
+            <div class="chatline"></div>
+            <div class="thread1">
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">荘助</p>
+                    </div>
+                    <p class="text1">
+                        孝司、あのブログ見てたんだ。
+                    </p>
+                </div>
+                <div class="post inview mypost">
+                    <div class="user">
+                        <img src="images/hosino.jpg">
+                        <p class="name">孝司</p>
+                    </div>
+                    <p class="text1">
+                        見てたよ。まさかお前だと思ってなかったけど。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">荘助</p>
+                    </div>
+                    <p class="text1">
+                        こっちもだよ。<br>
+                        学生の時の友達なんて連絡取ってなかったし、そんな可能性頭になかった。ネットって怖いね。<br>
+                        ところで、なんで正体わかったの？
+                    </p>
+                </div>
+                <div class="post inview mypost">
+                    <div class="user">
+                        <img src="images/hosino.jpg">
+                        <p class="name">孝司</p>
+                    </div>
+                    <p class="text1">
+                        ブログ見てたらなんとなく。で、一回考えたらそうとしか考えられなくなった。<br>
+                        京都出身とか、好きな小説家とか、高校卒業してないとか。多分知ってる人が見たらすぐわかるぞあれ。<br>
+                        あと決め手は、個人チャットの妙に空気読めない感じがそっくりだったこと。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">荘助</p>
+                    </div>
+                    <p class="text1">
+                        酷い。これでも当時と比べたらマシだと思うけどなあ。<br>
+                    </p>
+                </div>
+                <div class="post inview mypost">
+                    <div class="user">
+                        <img src="images/hosino.jpg">
+                        <p class="name">孝司</p>
+                    </div>
+                    <p class="text1">
+                        まあ謎解きブログなんて同級生で見てるの僕ぐらいだろうからいいけど。<br>
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">荘助</p>
+                    </div>
+                    <p class="text1">
+                        でもいきなり孝司の本名見せられたら恐怖だよ。<br>
+                        多分だけどやらない方がいいよ。
+                    </p>
+                </div>
+                <div class="post inview mypost">
+                    <div class="user">
+                        <img src="images/hosino.jpg">
+                        <p class="name">孝司</p>
+                    </div>
+                    <p class="text1">
+                        まあ確信はあったし。そっちの身元明かすならこっちも明かさないと怖いでしょ。
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/kanami.jpg">
+                        <p class="name">荘助</p>
+                    </div>
+                    <p class="text1">
+                        そりゃそうだけど。<br>
+                        そういえば、孝司も今京都に住んでるの？
+                    </p>
+                </div>
+                <div class="post inview mypost">
+                    <div class="user">
+                        <img src="images/hosino.jpg">
+                        <p class="name">孝司</p>
+                    </div>
+                    <p class="text1">
+                        京都だよ。なんならまだ東山だよ。<br>
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">荘助</p>
+                    </div>
+                    <p class="text1">
+                        久しぶりに家行ってもいい？
+                    </p>
+                </div>
+                <div class="post inview mypost">
+                    <div class="user">
+                        <img src="images/hosino.jpg">
+                        <p class="name">孝司</p>
+                    </div>
+                    <p class="text1">
+                        了解。<br>
+                        <img src="images/ryosyusou-map.jpg"><br>
+                        ここ。コーポ涼秋荘ってとこで、部屋番号は<br>
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">荘助</p>
+                    </div>
+                    <p class="text1">
+                        …本当？すぐ近くだ。今から行く。
+                    </p>
+                </div>
+                <div class="post inview mypost">
+                    <div class="user">
+                        <img src="images/hosino.jpg">
+                        <p class="name">孝司</p>
+                    </div>
+                    <p class="text1">
+                        え、今から!?
+                    </p>
+                </div>
+                <div class="post inview">
+                    <div class="user">
+                        <img src="images/bell.jpg">
+                        <p class="name">荘助</p>
+                    </div>
+                    <p class="text1">
+                        着いたよ。
+                    </p>
+                </div>
+                <div class="post inview mypost">
+                    <div class="user">
+                        <img src="images/hosino.jpg">
+                        <p class="name">孝司</p>
+                    </div>
+                    <p class="text1">
+                        怖いなあ!?
+                    </p>
+                </div>
+                <div class="chatend">
+                    <p>最新のコメントです</p>
+                </div>
+            </div>
+
+    </main>
+    <footer>
+        <p class="c-footer">
+            最終更新：2026年3月20日<br>
+            このWebサイトの内容はフィクションです。実在の人物・団体とは一切関係がありません。
+        </p>
+    </footer>
