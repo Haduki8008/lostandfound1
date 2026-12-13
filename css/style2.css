@@ -424,7 +424,58 @@ a:active {
 
 }
 
+.c-overlaybox {
+    width: 400px;
+    height: 280px;
+    background-color: #FFFFFF;
+    color: #333333;
+    font-family: sans-serif;
+    border-radius: 5px;
 
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    display: block;
+    mix-blend-mode: normal;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+}
+
+.c-overlaybox p {
+    font-size: 20px;
+    font-family: sans-serif;
+    margin: 10px auto 10px auto;
+    display: block;
+    width: 340px;
+    height: 30px;
+    text-align: center;
+}
+
+.c-overlaybox input {
+    width: 320px;
+    height: 36px;
+    color: #333333;
+    background: #EEEEEE;
+    border: #555555 1px solid;
+    margin: 10px auto 10px auto;
+    display: block;
+}
+
+.c-overlaybox button[type="button"] {
+    width: 180px;
+    height: 60px;
+    font-size: 24px;
+    font-family: sans-serif;
+    color: #FFFFFF;
+    background-color: #AA0000;
+    border: 2px solid;
+    border-radius: 7px;
+    text-align: center;
+    z-index: 100;
+    display: block;
+    margin: 20px auto;
+}
 
 .finalanswer {
     width: 400px;
