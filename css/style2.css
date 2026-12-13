@@ -103,63 +103,63 @@ main {
 
 #select2 {
     background-color: #FF0055;
-    opacity: 0;
-    pointer-events: none;
+    /* opacity: 0;
+    pointer-events: none; */
 }
 
 #select3 {
     background-color: #FF0088;
-    opacity: 0;
-    pointer-events: none;
+    /* opacity: 0;
+    pointer-events: none; */
 }
 
 #select4 {
     background-color: #FF55FF;
-    opacity: 0;
-    pointer-events: none;
+    /* opacity: 0;
+    pointer-events: none; */
 }
 
 #select5 {
     background-color: #AA00FF;
-    opacity: 0;
-    pointer-events: none;
+    /* opacity: 0;
+    pointer-events: none; */
 }
 
 #select6 {
     background-color: #8800FF;
-    opacity: 0;
-    pointer-events: none;
+    /* opacity: 0;
+    pointer-events: none; */
 }
 
 #select7 {
     background-color: #5500FF;
-    opacity: 0;
-    pointer-events: none;
+    /* opacity: 0;
+    pointer-events: none; */
 }
 
 #select8 {
     background-color: #2200FF;
-    opacity: 0;
-    pointer-events: none;
+    /* opacity: 0;
+    pointer-events: none; */
 }
 
 #select9 {
     background-color: #0000FF;
-    opacity: 0;
-    pointer-events: none;
+    /* opacity: 0;
+    pointer-events: none; */
 }
 
 #select10 {
-    background-color: #0000FF;
+    background-color: #0055FF;
     text-indent: -0.2em;
-    opacity: 0;
-    pointer-events: none;
+    /* opacity: 0;
+    pointer-events: none; */
 }
 
 #selectA {
-    background-color: #0055FF;
-    opacity: 0;
-    pointer-events: none;
+    background-color: #0088FF;
+    /* opacity: 0;
+    pointer-events: none; */
 }
 
 #select2 .show {
@@ -321,6 +321,7 @@ main {
 
 .text1 img {
     max-height: 480px;
+    max-width: 640px;
     margin: 10px 0;
 }
 
@@ -375,6 +376,9 @@ main {
     display: none;
 }
 
+.threadA {
+    display: none;
+}
 
 a {
     pointer-events: auto;
@@ -422,15 +426,17 @@ a:active {
 
 }
 
-.c-overlaybox {
+
+
+.finalanswer {
     width: 400px;
-    height: 290px;
+    height: 200px;
     background-color: #FFFFFF;
     color: #333333;
     font-family: sans-serif;
     border-radius: 5px;
 
-    position: fixed;
+    position: relative;
     inset: 0;
     margin: auto;
     display: block;
@@ -440,7 +446,7 @@ a:active {
     padding: 20px;
 }
 
-.c-overlaybox p {
+.finalanswer p {
     font-size: 20px;
     font-family: sans-serif;
     margin: 10px auto 10px auto;
@@ -450,7 +456,7 @@ a:active {
     text-align: center;
 }
 
-.c-overlaybox input {
+.finalanswer input {
     width: 320px;
     height: 36px;
     color: #333333;
@@ -460,7 +466,7 @@ a:active {
     display: block;
 }
 
-.c-overlaybox button[type="button"] {
+.finalanswer button[type="button"] {
     width: 180px;
     height: 60px;
     font-size: 24px;
@@ -475,7 +481,7 @@ a:active {
     margin: 20px auto;
 }
 
-.c-overlaybox .sub {
+.finalanswer .sub {
     font-size: 16px;
     height: 24px;
     line-height: 24px;
