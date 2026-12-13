@@ -10,9 +10,7 @@
 }
 
 /* ボックス確認用 */
-body * {
-    outline: 1px solid red;
-}
+
 
 .background {
     width: 100vw;
