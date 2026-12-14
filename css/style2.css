@@ -160,62 +160,62 @@ main {
     pointer-events: none;
 }
 
-#select2 .show {
+#select2.show {
     background-color: #FF0055;
     opacity: 1;
     pointer-events: auto;
 }
 
-#select3 .show {
+#select3.show {
     background-color: #FF0088;
     opacity: 1;
     pointer-events: auto;
 }
 
-#select4 .show {
+#select4.show {
     background-color: #FF55FF;
     opacity: 1;
     pointer-events: auto;
 }
 
-#select5 .show {
+#select5.show {
     background-color: #AA00FF;
     opacity: 1;
     pointer-events: auto;
 }
 
-#select6 .show {
+#select6.show {
     background-color: #8800FF;
     opacity: 1;
     pointer-events: auto;
 }
 
-#select7 .show {
+#select7.show {
     background-color: #5500FF;
     opacity: 1;
     pointer-events: auto;
 }
 
-#select8 .show {
+#select8.show {
     background-color: #2200FF;
     opacity: 1;
     pointer-events: auto;
 }
 
-#select9 .show {
+#select9.show {
     background-color: #0000FF;
     opacity: 1;
     pointer-events: auto;
 }
 
-#select10 .show {
+#select10.show {
     background-color: #0000FF;
     text-indent: -0.2em;
     opacity: 1;
     pointer-events: auto;
 }
 
-#selectA .show {
+#selectA.show {
     background-color: #0055FF;
     opacity: 1;
     pointer-events: auto;
