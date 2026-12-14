@@ -762,6 +762,8 @@ $(function () {
     });
 });
 
+// チャット2
+
 const KEY2 = "visited_2";
 
 function applyOpacity() {
@@ -786,6 +788,36 @@ window.addEventListener("DOMContentLoaded", () => {
 // 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
 window.addEventListener("storage", (event) => {
     if (event.key === KEY2 && event.newValue === "true") {
+        applyOpacity();
+    }
+});
+
+// チャット3
+
+const KEY3 = "visited_3";
+
+function applyOpacity() {
+    const target = document.getElementById("select3");
+    if (target && localStorage.getItem(KEY2) === "true") {
+        target.classList.add("show");
+    }
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint = window.location.pathname.endsWith("/hosino-profile.html");
+
+    if (isCheckpoint && !localStorage.getItem(KEY2)) {
+        localStorage.setItem(KEY3, "true");
+        alert("チャット3が更新されました");
+    }
+
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity();
+});
+
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY3 && event.newValue === "true") {
         applyOpacity();
     }
 });
