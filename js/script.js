@@ -777,7 +777,7 @@ const KEY = "visited_2";
 
 function applyOpacity() {
     const target = document.getElementById("#select2");
-    if (target && localStorage.getItem() === "true") {
+    if (target && localStorage.getItem(KEY) === "true") {
         target.classList.add("show");
     }
 }
