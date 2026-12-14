@@ -764,30 +764,28 @@ $(function () {
 
 window.addEventListener("DOMContentLoaded", () => {
     const isCheckpoint = window.location.pathname.endsWith("/discover.html");
-    const key = "visited_2";
+    const key2 = "visited_2";
 
     if (isCheckpoint && !localStorage.getItem(key)) {
-        localStorage.setItem(key, "true");
+        localStorage.setItem(key2, "true");
         // /checkpoint.html を初めて開いたときの処理
         alert("チャット2が更新されました");
     }
 });
 
-const KEY = "visited_2";
+const KEY2 = "visited_2";
 
 function applyOpacity() {
     const target = document.getElementById("#select2");
-    if (target && localStorage.getItem(KEY) === "true") {
+    if (target && localStorage.getItem(KEY2) === "true") {
         target.classList.add("show");
     }
 }
-
 // ページ読み込み時にすでに保存されていれば反映
-window.addEventListener("DOMContentLoaded", applyOpacity);
-
+// window.addEventListener("DOMContentLoaded", applyOpacity);
 // 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
 window.addEventListener("storage", (event) => {
-    if (event.key === KEY && event.newValue === "true") {
+    if (event.key === KEY2 && event.newValue === "true") {
         applyOpacity();
     }
 });
