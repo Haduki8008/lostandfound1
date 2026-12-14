@@ -762,77 +762,107 @@ $(function () {
     });
 });
 
-$(function () {
-    var path = location.pathname;
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint = window.location.pathname.endsWith("/discover.html");
+    const key = "visited_2";
 
-    if (path.endsWith('/discover.html')) {
+    if (isCheckpoint && !localStorage.getItem(key)) {
+        localStorage.setItem(key, "true");
+        // /checkpoint.html を初めて開いたときの処理
         alert("チャット2が更新されました");
     }
 });
 
-$(function () {
-    var path = location.pathname;
+const KEY = "visited_2";
 
-    if (path.endsWith('/hosino-profile.html')) {
-        alert("チャット3が更新されました");
+function applyOpacity() {
+    const target = document.getElementById("#select2");
+    if (target && localStorage.getItem() === "true") {
+        target.classList.add("show");
+    }
+}
+
+// ページ読み込み時にすでに保存されていれば反映
+window.addEventListener("DOMContentLoaded", applyOpacity);
+
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY && event.newValue === "true") {
+        applyOpacity();
     }
 });
 
-$(function () {
-    var path = location.pathname;
+// $(function () {
+//     var path = location.pathname;
 
-    if (path.endsWith('/blog-hosino.html')) {
-        alert("チャット4が更新されました");
-    }
-});
+//     if (path.endsWith('/discover.html')) {
+//         alert("チャット2が更新されました");
+//     }
+// });
 
-$(function () {
-    var path = location.pathname;
+// $(function () {
+//     var path = location.pathname;
 
-    if (path.endsWith('/iq.html')) {
-        alert("チャット5が更新されました");
-    }
-});
+//     if (path.endsWith('/hosino-profile.html')) {
+//         alert("チャット3が更新されました");
+//     }
+// });
 
-$(function () {
-    var path = location.pathname;
+// $(function () {
+//     var path = location.pathname;
 
-    if (path.endsWith('/c-sosuke.html')) {
-        alert("チャット6が更新されました");
-    }
-});
+//     if (path.endsWith('/blog-hosino.html')) {
+//         alert("チャット4が更新されました");
+//     }
+// });
 
-$(function () {
-    var path = location.pathname;
+// $(function () {
+//     var path = location.pathname;
 
-    if (path.endsWith('/obituary.html')) {
-        alert("チャット7が更新されました");
-    }
-});
+//     if (path.endsWith('/iq.html')) {
+//         alert("チャット5が更新されました");
+//     }
+// });
 
-$(function () {
-    var path = location.pathname;
+// $(function () {
+//     var path = location.pathname;
 
-    if (path.endsWith('/hearing.html')) {
-        alert("チャット8が更新されました");
-    }
-});
+//     if (path.endsWith('/c-sosuke.html')) {
+//         alert("チャット6が更新されました");
+//     }
+// });
 
-$(function () {
-    var path = location.pathname;
+// $(function () {
+//     var path = location.pathname;
 
-    if (path.endsWith('/kanami.html')) {
-        alert("チャット9が更新されました");
-    }
-});
+//     if (path.endsWith('/obituary.html')) {
+//         alert("チャット7が更新されました");
+//     }
+// });
 
-$(function () {
-    var path = location.pathname;
+// $(function () {
+//     var path = location.pathname;
 
-    if (path.endsWith('/end.html')) {
-        alert("チャット10が更新されました");
-    }
-});
+//     if (path.endsWith('/hearing.html')) {
+//         alert("チャット8が更新されました");
+//     }
+// });
+
+// $(function () {
+//     var path = location.pathname;
+
+//     if (path.endsWith('/kanami.html')) {
+//         alert("チャット9が更新されました");
+//     }
+// });
+
+// $(function () {
+//     var path = location.pathname;
+
+//     if (path.endsWith('/end.html')) {
+//         alert("チャット10が更新されました");
+//     }
+// });
 
 $(function () {
     $("#select1").click(function () {
