@@ -762,27 +762,27 @@ $(function () {
     });
 });
 
-window.addEventListener("DOMContentLoaded", () => {
-    const isCheckpoint = window.location.pathname.endsWith("/discover.html");
-    const key2 = "visited_2";
-
-    if (isCheckpoint && !localStorage.getItem(key)) {
-        localStorage.setItem(key2, "true");
-        // /checkpoint.html を初めて開いたときの処理
-        alert("チャット2が更新されました");
-    }
-});
-
 const KEY2 = "visited_2";
 
 function applyOpacity() {
-    const target = document.getElementById("#select2");
+    const target = document.getElementById("select2");
     if (target && localStorage.getItem(KEY2) === "true") {
         target.classList.add("show");
     }
 }
-// ページ読み込み時にすでに保存されていれば反映
-// window.addEventListener("DOMContentLoaded", applyOpacity);
+
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint = window.location.pathname.endsWith("/discover.html");
+
+    if (isCheckpoint && !localStorage.getItem(KEY2)) {
+        localStorage.setItem(KEY2, "true");
+        alert("チャット2が更新されました");
+    }
+
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity();
+});
+
 // 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
 window.addEventListener("storage", (event) => {
     if (event.key === KEY2 && event.newValue === "true") {
