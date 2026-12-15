@@ -762,6 +762,37 @@ $(function () {
     });
 });
 
+// チャット1
+
+const KEY1 = "visited_1";
+
+function applyOpacity() {
+    const target1 = document.getElementById("select1");
+    if (target1 && localStorage.getItem(KEY1) === "true") {
+        target1.classList.add("show");
+    }
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint = window.location.pathname.endsWith("/index.html");
+
+    if (isCheckpoint && !localStorage.getItem(KEY1)) {
+        localStorage.setItem(KEY1, "true");
+        alert("ようこそ、Kのパズル資料館へ。\n引き続き、私の謎をお楽しみください。\n\n彼の死を無駄にしないためにも、ね？");
+    }
+
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity();
+});
+
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY1 && event.newValue === "true") {
+        applyOpacity();
+    }
+});
+
+
 // チャット2
 
 const KEY2 = "visited_2";
@@ -774,9 +805,9 @@ function applyOpacity() {
 }
 
 window.addEventListener("DOMContentLoaded", () => {
-    const isCheckpoint = window.location.pathname.endsWith("/discover.html");
+    const isCheckpoint2 = window.location.pathname.endsWith("/discover.html");
 
-    if (isCheckpoint && !localStorage.getItem(KEY2)) {
+    if (isCheckpoint2 && !localStorage.getItem(KEY2)) {
         localStorage.setItem(KEY2, "true");
         alert("チャット2が更新されました");
     }
@@ -804,9 +835,9 @@ function applyOpacity() {
 }
 
 window.addEventListener("DOMContentLoaded", () => {
-    const isCheckpoint = window.location.pathname.endsWith("/hosino-profile.html");
+    const isCheckpoint3 = window.location.pathname.endsWith("/hosino-profile.html");
 
-    if (isCheckpoint && !localStorage.getItem(KEY3)) {
+    if (isCheckpoint3 && !localStorage.getItem(KEY3)) {
         localStorage.setItem(KEY3, "true");
         alert("チャット3が更新されました");
     }
