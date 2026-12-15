@@ -853,77 +853,247 @@ window.addEventListener("storage", (event) => {
     }
 });
 
-// $(function () {
-//     var path = location.pathname;
+// チャット4
 
-//     if (path.endsWith('/discover.html')) {
-//         alert("チャット2が更新されました");
-//     }
-// });
+const KEY4 = "visited_4";
 
-// $(function () {
-//     var path = location.pathname;
+function applyOpacity4() {
+    const target4 = document.getElementById("select4");
+    if (target4 && localStorage.getItem(KEY4) === "true") {
+        target4.classList.add("show");
+    }
+}
 
-//     if (path.endsWith('/hosino-profile.html')) {
-//         alert("チャット3が更新されました");
-//     }
-// });
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint4 = window.location.pathname.endsWith("/blog-hosino.html");
 
-// $(function () {
-//     var path = location.pathname;
+    if (isCheckpoint4 && !localStorage.getItem(KEY4)) {
+        localStorage.setItem(KEY4, "true");
+        alert("チャット4が更新されました");
+    }
 
-//     if (path.endsWith('/blog-hosino.html')) {
-//         alert("チャット4が更新されました");
-//     }
-// });
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity4();
+});
 
-// $(function () {
-//     var path = location.pathname;
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY4 && event.newValue === "true") {
+        applyOpacity4();
+    }
+});
 
-//     if (path.endsWith('/iq.html')) {
-//         alert("チャット5が更新されました");
-//     }
-// });
+// チャット5
 
-// $(function () {
-//     var path = location.pathname;
+const KEY5 = "visited_5";
 
-//     if (path.endsWith('/c-sosuke.html')) {
-//         alert("チャット6が更新されました");
-//     }
-// });
+function applyOpacity5() {
+    const target5 = document.getElementById("select5");
+    if (target5 && localStorage.getItem(KEY5) === "true") {
+        target5.classList.add("show");
+    }
+}
 
-// $(function () {
-//     var path = location.pathname;
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint5 = window.location.pathname.endsWith("/iq.html");
 
-//     if (path.endsWith('/obituary.html')) {
-//         alert("チャット7が更新されました");
-//     }
-// });
+    if (isCheckpoint5 && !localStorage.getItem(KEY5)) {
+        localStorage.setItem(KEY5, "true");
+        alert("チャット5が更新されました");
+    }
 
-// $(function () {
-//     var path = location.pathname;
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity5();
+});
 
-//     if (path.endsWith('/hearing.html')) {
-//         alert("チャット8が更新されました");
-//     }
-// });
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY5 && event.newValue === "true") {
+        applyOpacity5();
+    }
+});
 
-// $(function () {
-//     var path = location.pathname;
+// チャット6
 
-//     if (path.endsWith('/kanami.html')) {
-//         alert("チャット9が更新されました");
-//     }
-// });
+const KEY6 = "visited_6";
 
-// $(function () {
-//     var path = location.pathname;
+function applyOpacity6() {
+    const target6 = document.getElementById("select6");
+    if (target6 && localStorage.getItem(KEY6) === "true") {
+        target6.classList.add("show");
+    }
+}
 
-//     if (path.endsWith('/end.html')) {
-//         alert("チャット10が更新されました");
-//     }
-// });
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint6 = window.location.pathname.endsWith("/c-sosuke.html");
+
+    if (isCheckpoint6 && !localStorage.getItem(KEY6)) {
+        localStorage.setItem(KEY6, "true");
+        alert("チャット6が更新されました");
+    }
+
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity6();
+});
+
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY6 && event.newValue === "true") {
+        applyOpacity6();
+    }
+});
+
+// チャット7
+
+const KEY7 = "visited_7";
+
+function applyOpacity7() {
+    const target7 = document.getElementById("select7");
+    if (target7 && localStorage.getItem(KEY7) === "true") {
+        target7.classList.add("show");
+    }
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint7 = window.location.pathname.endsWith("/obituary.html");
+
+    if (isCheckpoint7 && !localStorage.getItem(KEY7)) {
+        localStorage.setItem(KEY7, "true");
+        alert("チャット7が更新されました");
+    }
+
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity7();
+});
+
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY7 && event.newValue === "true") {
+        applyOpacity7();
+    }
+});
+
+// チャット8
+
+const KEY8 = "visited_8";
+
+function applyOpacity8() {
+    const target8 = document.getElementById("select8");
+    if (target8 && localStorage.getItem(KEY8) === "true") {
+        target8.classList.add("show");
+    }
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint8 = window.location.pathname.endsWith("/hearing.html");
+
+    if (isCheckpoint8 && !localStorage.getItem(KEY8)) {
+        localStorage.setItem(KEY8, "true");
+        alert("チャット8が更新されました");
+    }
+
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity8();
+});
+
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY8 && event.newValue === "true") {
+        applyOpacity8();
+    }
+});
+
+// チャット8
+
+const KEY8 = "visited_8";
+
+function applyOpacity8() {
+    const target8 = document.getElementById("select8");
+    if (target8 && localStorage.getItem(KEY8) === "true") {
+        target8.classList.add("show");
+    }
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint8 = window.location.pathname.endsWith("/hearing.html");
+
+    if (isCheckpoint8 && !localStorage.getItem(KEY8)) {
+        localStorage.setItem(KEY8, "true");
+        alert("チャット8が更新されました");
+    }
+
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity8();
+});
+
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY8 && event.newValue === "true") {
+        applyOpacity8();
+    }
+});
+
+// チャット9
+
+const KEY8 = "visited_9";
+
+function applyOpacity9() {
+    const target9 = document.getElementById("select9");
+    if (target9 && localStorage.getItem(KEY9) === "true") {
+        target9.classList.add("show");
+    }
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint9 = window.location.pathname.endsWith("/kanami.html");
+
+    if (isCheckpoint9 && !localStorage.getItem(KEY9)) {
+        localStorage.setItem(KEY9, "true");
+        alert("チャット9が更新されました");
+    }
+
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity9();
+});
+
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY9 && event.newValue === "true") {
+        applyOpacity9();
+    }
+});
+
+// チャット10
+
+const KEY8 = "visited_10";
+
+function applyOpacity10() {
+    const target10 = document.getElementById("select10");
+    if (target10 && localStorage.getItem(KEY10) === "true") {
+        target10.classList.add("show");
+    }
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+    const isCheckpoint10 = window.location.pathname.endsWith("/end.html");
+
+    if (isCheckpoint10 && !localStorage.getItem(KEY10)) {
+        localStorage.setItem(KEY10, "true");
+        alert("チャット10が更新されました");
+    }
+
+    // ページ読み込み時にすでに保存されていれば反映
+    applyOpacity10();
+});
+
+// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
+window.addEventListener("storage", (event) => {
+    if (event.key === KEY10 && event.newValue === "true") {
+        applyOpacity10();
+    }
+});
+
+
 
 $(function () {
     $("#select1").click(function () {
