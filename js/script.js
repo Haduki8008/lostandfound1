@@ -798,7 +798,7 @@ const KEY3 = "visited_3";
 
 function applyOpacity() {
     const target = document.getElementById("select3");
-    if (target && localStorage.getItem(KEY2) === "true") {
+    if (target && localStorage.getItem(KEY3) === "true") {
         target.classList.add("show");
     }
 }
@@ -806,7 +806,7 @@ function applyOpacity() {
 window.addEventListener("DOMContentLoaded", () => {
     const isCheckpoint = window.location.pathname.endsWith("/hosino-profile.html");
 
-    if (isCheckpoint && !localStorage.getItem(KEY2)) {
+    if (isCheckpoint && !localStorage.getItem(KEY3)) {
         localStorage.setItem(KEY3, "true");
         alert("チャット3が更新されました");
     }
