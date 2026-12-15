@@ -1003,36 +1003,6 @@ window.addEventListener("storage", (event) => {
     }
 });
 
-// チャット8
-
-const KEY8 = "visited_8";
-
-function applyOpacity8() {
-    const target8 = document.getElementById("select8");
-    if (target8 && localStorage.getItem(KEY8) === "true") {
-        target8.classList.add("show");
-    }
-}
-
-window.addEventListener("DOMContentLoaded", () => {
-    const isCheckpoint8 = window.location.pathname.endsWith("/hearing.html");
-
-    if (isCheckpoint8 && !localStorage.getItem(KEY8)) {
-        localStorage.setItem(KEY8, "true");
-        alert("チャット8が更新されました");
-    }
-
-    // ページ読み込み時にすでに保存されていれば反映
-    applyOpacity8();
-});
-
-// 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
-window.addEventListener("storage", (event) => {
-    if (event.key === KEY8 && event.newValue === "true") {
-        applyOpacity8();
-    }
-});
-
 // チャット9
 
 const KEY8 = "visited_9";
