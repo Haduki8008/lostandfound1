@@ -797,7 +797,7 @@ window.addEventListener("storage", (event) => {
 
 const KEY2 = "visited_2";
 
-function applyOpacity() {
+function applyOpacity2() {
     const target2 = document.getElementById("select2");
     if (target2 && localStorage.getItem(KEY2) === "true") {
         target2.classList.add("show");
@@ -813,13 +813,13 @@ window.addEventListener("DOMContentLoaded", () => {
     }
 
     // ページ読み込み時にすでに保存されていれば反映
-    applyOpacity();
+    applyOpacity2();
 });
 
 // 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
 window.addEventListener("storage", (event) => {
     if (event.key === KEY2 && event.newValue === "true") {
-        applyOpacity();
+        applyOpacity2();
     }
 });
 
@@ -827,7 +827,7 @@ window.addEventListener("storage", (event) => {
 
 const KEY3 = "visited_3";
 
-function applyOpacity() {
+function applyOpacity3() {
     const target3 = document.getElementById("select3");
     if (target3 && localStorage.getItem(KEY3) === "true") {
         target3.classList.add("show");
@@ -843,13 +843,13 @@ window.addEventListener("DOMContentLoaded", () => {
     }
 
     // ページ読み込み時にすでに保存されていれば反映
-    applyOpacity();
+    applyOpacity3();
 });
 
 // 別タブ・別ウィンドウで localStorage が更新された瞬間に反映
 window.addEventListener("storage", (event) => {
     if (event.key === KEY3 && event.newValue === "true") {
-        applyOpacity();
+        applyOpacity3();
     }
 });
 
