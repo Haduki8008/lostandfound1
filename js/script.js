@@ -1005,7 +1005,7 @@ window.addEventListener("storage", (event) => {
 
 // チャット9
 
-const KEY8 = "visited_9";
+const KEY9 = "visited_9";
 
 function applyOpacity9() {
     const target9 = document.getElementById("select9");
@@ -1035,7 +1035,7 @@ window.addEventListener("storage", (event) => {
 
 // チャット10
 
-const KEY8 = "visited_10";
+const KEY10 = "visited_10";
 
 function applyOpacity10() {
     const target10 = document.getElementById("select10");
