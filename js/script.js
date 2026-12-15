@@ -767,9 +767,9 @@ $(function () {
 const KEY2 = "visited_2";
 
 function applyOpacity() {
-    const target = document.getElementById("select2");
-    if (target && localStorage.getItem(KEY2) === "true") {
-        target.classList.add("show");
+    const target2 = document.getElementById("select2");
+    if (target2 && localStorage.getItem(KEY2) === "true") {
+        target2.classList.add("show");
     }
 }
 
@@ -797,9 +797,9 @@ window.addEventListener("storage", (event) => {
 const KEY3 = "visited_3";
 
 function applyOpacity() {
-    const target = document.getElementById("select3");
-    if (target && localStorage.getItem(KEY3) === "true") {
-        target.classList.add("show");
+    const target3 = document.getElementById("select3");
+    if (target3 && localStorage.getItem(KEY3) === "true") {
+        target3.classList.add("show");
     }
 }
 
