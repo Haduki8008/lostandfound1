@@ -766,12 +766,12 @@ $(function () {
 
 const KEY1 = "visited_1";
 
-function applyOpacity() {
-    const target1 = document.getElementById("select1");
-    if (target1 && localStorage.getItem(KEY1) === "true") {
-        target1.classList.add("show");
-    }
-}
+// function applyOpacity() {
+//     const target1 = document.getElementById("select1");
+//     if (target1 && localStorage.getItem(KEY1) === "true") {
+//         target1.classList.add("show");
+//     }
+// }
 
 window.addEventListener("DOMContentLoaded", () => {
     const isCheckpoint = window.location.pathname.endsWith("/index.html");
