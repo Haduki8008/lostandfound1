@@ -1080,6 +1080,10 @@ $(function () {
     $(".climax").click(function () {
         alert("解答編が更新されました");
         $('#selectA').addClass("show");
+        window.scroll({
+    top: 0,
+    behavior: "smooth",
+  });
     })
 });
 
