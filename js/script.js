@@ -1093,6 +1093,8 @@ $(function () {
         $(".chatbox .threadA").fadeOut(500);
         $(".select").css("background-color", "#333333");
         $(".select:nth-child(1)").css("background-color", "#FF0000");
+                document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
     });
 });
 
@@ -1111,6 +1113,8 @@ $(function () {
         $(".chatbox .threadA").fadeOut(500);
         $(".select").css("background-color", "#333333");
         $(".select:nth-child(2)").css("background-color", "#FF0055");
+                document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
     });
 });
 
@@ -1129,6 +1133,8 @@ $(function () {
         $(".chatbox .threadA").fadeOut(500);
         $(".select").css("background-color", "#333333");
         $(".select:nth-child(3)").css("background-color", "#FF0088");
+                document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
     });
 });
 
@@ -1147,6 +1153,8 @@ $(function () {
         $(".chatbox .threadA").fadeOut(500);
         $(".select").css("background-color", "#333333");
         $(".select:nth-child(4)").css("background-color", "#FF55FF");
+                document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
     });
 });
 
@@ -1165,6 +1173,8 @@ $(function () {
         $(".chatbox .threadA").fadeOut(500);
         $(".select").css("background-color", "#333333");
         $(".select:nth-child(5)").css("background-color", "#AA00FF");
+                document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
     });
 });
 
@@ -1183,6 +1193,8 @@ $(function () {
         $(".chatbox .threadA").fadeOut(500);
         $(".select").css("background-color", "#333333");
         $(".select:nth-child(6)").css("background-color", "#8800FF");
+                document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
     });
 });
 
@@ -1201,6 +1213,8 @@ $(function () {
         $(".chatbox .threadA").fadeOut(500);
         $(".select").css("background-color", "#333333");
         $(".select:nth-child(7)").css("background-color", "#5500FF");
+                document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
     });
 });
 
@@ -1219,6 +1233,8 @@ $(function () {
         $(".chatbox .threadA").fadeOut(500);
         $(".select").css("background-color", "#333333");
         $(".select:nth-child(8)").css("background-color", "#2200FF");
+                document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
     });
 });
 
@@ -1237,6 +1253,8 @@ $(function () {
         $(".chatbox .threadA").fadeOut(500);
         $(".select").css("background-color", "#333333");
         $(".select:nth-child(9)").css("background-color", "#0000FF");
+                document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
     });
 });
 
@@ -1255,6 +1273,8 @@ $(function () {
         $(".chatbox .threadA").fadeOut(500);
         $(".select").css("background-color", "#333333");
         $(".select:nth-child(10)").css("background-color", "#0055FF");
+                document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
     });
 });
 
@@ -1299,7 +1319,7 @@ $(function () {
         $(".vote1.true p").prepend('○');
         $(".vote1.false").css("background-color", "#555555");
         $(".vote1.false p").prepend('×');
-
+        $(".vote1").css('pointer-events', 'none');
     })
 });
 
@@ -1313,6 +1333,7 @@ $(function () {
         $(".vote2.true p").prepend('○');
         $(".vote2.false").css("background-color", "#555555");
         $(".vote2.false p").prepend('×');
+                $(".vote2").css('pointer-events', 'none');
     })
 });
 
@@ -1324,6 +1345,7 @@ $(function () {
         document.removeEventListener('wheel', noscroll);
         $(".vote3.true").css("background-color", "#00ff80");
         $(".vote3.true p").prepend('○');
+                $(".vote3").css('pointer-events', 'none');
     })
 });
 
@@ -1337,6 +1359,7 @@ $(function () {
         $(".vote4.true p").prepend('○');
         $(".vote4.false").css("background-color", "#555555");
         $(".vote4.false p").prepend('×');
+                $(".vote4").css('pointer-events', 'none');
     })
 });
 
