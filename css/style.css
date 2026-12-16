@@ -1744,9 +1744,20 @@ img.moon {
 }
 
 
+.letterbox7 {
+    font-size: 84px;
+    font-family: "Shippori Mincho", serif;
+    color: #313131;
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    z-index: 100;
+}
+
 .textbox7 {
     padding: 20px;
     border: #FFFFFF 2px solid;
+    position: relative;
 }
 
 .textbox8 {
