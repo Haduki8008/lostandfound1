@@ -1812,6 +1812,7 @@ img.moon {
     position: relative;
     overflow: hidden;
     top: -100px;
+        pointer-events: none;
 }
 
 .tape1 {
@@ -1824,6 +1825,7 @@ img.moon {
     left: -50px;
     box-shadow: 3px 3px 5px #000000;
     z-index: 10;
+        pointer-events: none;
 }
 
 .tape2 {
@@ -1837,6 +1839,7 @@ img.moon {
     left: -50px;
     box-shadow: 3px 3px 5px #000000;
     z-index: 8;
+        pointer-events: none;
 }
 
 .answerbox {
@@ -1854,6 +1857,7 @@ img.moon {
     top: 20px;
     right: 10px;
     z-index: 100;
+    pointer-events: auto;
 }
 
 .afteranswer {
@@ -1867,6 +1871,7 @@ img.moon {
     transform: rotate(5deg);
     z-index: 70;
     box-shadow: 3px 3px 5px #000000;
+    pointer-events: auto;
 }
 
 
@@ -1915,6 +1920,7 @@ img.moon {
     border-radius: 10px;
     outline-offset: -5px;
     outline: solid 2px #FFFFFF;
+    pointer-events: auto;
 }
 
 .response p {
@@ -1929,6 +1935,7 @@ img.moon {
     display: flex;
     margin: 10px auto;
     position: relative;
+    pointer-events: auto;
 }
 
 .int {
