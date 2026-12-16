@@ -1076,6 +1076,12 @@ window.addEventListener("storage", (event) => {
     }
 });
 
+$(function () {
+    $(".climax").click(function () {
+        alert("解答編が更新されました");
+        $('#selectA').addClass("show");
+    })
+});
 
 
 $(function () {
