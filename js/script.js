@@ -762,6 +762,19 @@ $(function () {
     });
 });
 
+function noscroll(e) {
+    e.preventDefault();
+}
+
+$(function () {
+    $(".lock").on("inview", function (event, isInView) {
+        if (isInView) {
+            document.addEventListener('touchmove', noscroll, { passive: false });
+            document.addEventListener('wheel', noscroll, { passive: false });
+        }
+    });
+});
+
 // チャット1
 
 const KEY1 = "visited_1";
@@ -1276,19 +1289,55 @@ $(function () {
 //     });
 // });
 
-// 対象とするパスを指定
-const targetPath = '/etc2.html';
+$(function () {
+    $(".vote1").click(function () {
+        $(".survey1").css("margin-bottom", "10px");
+        $(".survey1").removeClass('lock');
+        document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
+        $(".vote1.true").css("background-color", "#00ff80");
+        $(".vote1.true p").prepend('○');
+        $(".vote1.false").css("background-color", "#555555");
+        $(".vote1.false p").prepend('×');
 
-if (window.location.pathname === targetPath) {
-    // ページを離れる直前に発火（確認ダイアログや後処理）
-    window.addEventListener('onbeforeunload', (event) => {
-        // 離脱確認ダイアログを出す場合
-        alert("？")
-    });
+    })
+});
 
-    // ページが隠れた時・離脱時の処理（送信や状態保存など）
-    window.addEventListener('pagehide', () => {
-        // ここに離脱時の処理を書く
-        alert("最後の答えは、あれでよかったのでしょうか？")
-    });
-}
+$(function () {
+    $(".vote2").click(function () {
+        $(".survey2").css("margin-bottom", "10px");
+        $(".survey2").removeClass('lock');
+        document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
+        $(".vote2.true").css("background-color", "#00ff80");
+        $(".vote2.true p").prepend('○');
+        $(".vote2.false").css("background-color", "#555555");
+        $(".vote2.false p").prepend('×');
+    })
+});
+
+$(function () {
+    $(".vote3").click(function () {
+        $(".survey3").css("margin-bottom", "10px");
+        $(".survey3").removeClass('lock');
+        document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
+        $(".vote3.true").css("background-color", "#00ff80");
+        $(".vote3.true p").prepend('○');
+    })
+});
+
+$(function () {
+    $(".vote4").click(function () {
+        $(".survey4").css("margin-bottom", "10px");
+        $(".survey4").removeClass('lock');
+        document.removeEventListener('touchmove', noscroll);
+        document.removeEventListener('wheel', noscroll);
+        $(".vote4.true").css("background-color", "#00ff80");
+        $(".vote4.true p").prepend('○');
+        $(".vote4.false").css("background-color", "#555555");
+        $(".vote4.false p").prepend('×');
+    })
+});
+
+
