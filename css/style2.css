@@ -286,6 +286,162 @@ main {
     opacity: 1;
 }
 
+.survey1 {
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    height: auto;
+    margin: 10px 10px 1000px 10px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px;
+    opacity: 0;
+    transform: translate(0, 100px);
+    transition: 0.5s;
+}
+
+.survey1.is-show {
+    transform: translate(0, 0);
+    opacity: 1;
+}
+
+.survey2 {
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    height: auto;
+    margin: 10px 10px 1000px 10px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px;
+    opacity: 0;
+    transform: translate(0, 100px);
+    transition: 0.5s;
+}
+
+.survey2.is-show {
+    transform: translate(0, 0);
+    opacity: 1;
+}
+
+.survey3 {
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    height: auto;
+    margin: 10px 10px 1000px 10px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px;
+    opacity: 0;
+    transform: translate(0, 100px);
+    transition: 0.5s;
+}
+
+.survey3.is-show {
+    transform: translate(0, 0);
+    opacity: 1;
+}
+
+.survey4 {
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    height: auto;
+    margin: 10px 10px 1000px 10px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px;
+    opacity: 0;
+    transform: translate(0, 100px);
+    transition: 0.5s;
+}
+
+.survey4.is-show {
+    transform: translate(0, 0);
+    opacity: 1;
+}
+
+.vote1 {
+    height: 40px;
+    width: 48%;
+    background-color: #DDDDDD;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 40px;
+    margin: auto;
+}
+
+.vote1:hover {
+    background-color: #333333;
+    color: #FFFFFF;
+    transition: 0.5s;
+}
+
+.vote2 {
+    height: 40px;
+    width: 31%;
+    background-color: #DDDDDD;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 40px;
+    margin: auto;
+}
+
+.vote2:hover {
+    background-color: #333333;
+    color: #FFFFFF;
+    transition: 0.5s;
+}
+
+.vote3 {
+    height: 40px;
+    width: 31%;
+    background-color: #DDDDDD;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 40px;
+    margin: auto;
+}
+
+.vote3:hover {
+    background-color: #333333;
+    color: #FFFFFF;
+    transition: 0.5s;
+}
+
+.vote4 {
+    height: 40px;
+    width: 31%;
+    background-color: #DDDDDD;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 40px;
+    margin: auto;
+}
+
+.vote4:hover {
+    background-color: #333333;
+    color: #FFFFFF;
+    transition: 0.5s;
+}
+
 
 .user {
     height: 60px;
