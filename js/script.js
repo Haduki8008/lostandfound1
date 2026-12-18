@@ -470,34 +470,34 @@ $(function () {
 
 $(function () {
     $(".backimg").draggable({
-        containment: [-200, 220, 600, 510],
+        containment: "parent",
         scroll: false,
         stop: function (event, ui) {
-
+            console.log("position:", ui.position.left, ui.position.top);
             var posX = ui.position.left;
             var posY = ui.position.top;
 
-            if (-950 < posX && posX <= -810) {
+            if (60 < posX && posX <= 210) {
                 $('img.moon').attr('src', 'images/moon_c2.jpg');
                 $('.q5').removeClass('fullmoon');
                 $('.q5').removeClass('newmoon');
             }
-            else if (-810 < posX && posX <= -690) {
+            else if (210 < posX && posX <= 310) {
                 $('img.moon').attr('src', 'images/moon_h2.jpg');
                 $('.q5').removeClass('fullmoon');
                 $('.q5').removeClass('newmoon');
             }
-            else if (-690 < posX && posX <= -620) {
+            else if (310 < posX && posX <= 370) {
                 $('img.moon').attr('src', 'images/moon_f.jpg');
                 $('.q5').addClass('fullmoon');
                 $('.q5').removeClass('newmoon');
             }
-            else if (-620 < posX && posX <= -500) {
+            else if (370 < posX && posX <= 470) {
                 $('img.moon').attr('src', 'images/moon_h1.jpg');
                 $('.q5').removeClass('fullmoon');
                 $('.q5').removeClass('newmoon');
             }
-            else if (-500 < posX && posX <= -360) {
+            else if (470 < posX && posX <= 610) {
                 $('img.moon').attr('src', 'images/moon_c1.jpg');
                 $('.q5').removeClass('fullmoon');
                 $('.q5').removeClass('newmoon');
@@ -512,28 +512,24 @@ $(function () {
 });
 
 $(function () {
-    $(".earthimg").draggable({
-        containment: [550, 1200, 850, 1200],
+    $(".moving2 img").draggable({
+        containment: "parent",
         scroll: false,
         stop: function (event, ui) {
-
+            console.log("position:", ui.position.left, ui.position.top);
             var posX = ui.position.left;
             var posY = ui.position.top;
 
-            if (-282 < posX && posX <= -115) {
-                $('.moonshadow').css({ position: 'absolute', left: '-160px' });
-                $('.q5').removeClass('eclipse');
-            }
-            else if (-115 < posX && posX <= -45) {
+            if (300 < posX && posX <= 450) {
                 $('.moonshadow').css({ position: 'absolute', left: '-80px' });
                 $('.q5').removeClass('eclipse');
             }
-            else if (-45 < posX && posX <= -15) {
+            else if (450 < posX && posX <= 520) {
                 $('.moonshadow').css({ position: 'absolute', left: '0px' });
                 $('.q5').addClass('eclipse');
             }
             else {
-                $('.moonshadow').css({ position: 'absolute', left: '80px' });
+                $('.moonshadow').css({ position: 'absolute', left: '-160px' });
                 $('.q5').removeClass('eclipse');
             }
         }
@@ -545,11 +541,11 @@ $(function () {
         var $keyword = $('#answer5').val();
 
         // 「Answer」を入力でリンクに遷移
-        if ($keyword === 'newmoon' && $('.q5').hasClass('newmoon')) {
+        if ($keyword.toUpperCase() === 'NEWMOON' && $('.q5').hasClass('newmoon')) {
             window.location.href = 'newmoon.html';
         }
 
-        else if ($keyword === 'eclipse' && $('.q5').hasClass('fullmoon') && $('.q5').hasClass('eclipse')) {
+        else if ($keyword.toUpperCase() === 'ECLIPSE' && $('.q5').hasClass('fullmoon') && $('.q5').hasClass('eclipse')) {
             window.location.href = 'eclipse.html';
         }
 
@@ -559,7 +555,6 @@ $(function () {
 
     });
 });
-
 $(function () {
     $('.q6 button').click(function () {
         var $keyword = $('#answer6').val();
