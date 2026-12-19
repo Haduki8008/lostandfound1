@@ -390,7 +390,7 @@ $(function () {
             window.location.href = 'shimane.html';
         }
 
-        else if ($keyword === 'ハワイ') {
+        else if ($keyword === 'ハワイ'&& localStorage.getItem(KEY8)) {
             window.location.href = 'hawaii.html';
         }
 
@@ -410,7 +410,7 @@ $(function () {
             window.location.href = 'mahoroba.html';
         }
 
-        else if ($keyword === 'PROOF') {
+        else if ($keyword === 'PROOF'&& localStorage.getItem(KEY8)) {
             window.location.href = 'proof.html';
         }
 
@@ -430,7 +430,7 @@ $(function () {
             window.location.href = 'fukuoka.html';
         }
 
-        else if ($keyword === '北海道') {
+        else if ($keyword === '北海道'&& localStorage.getItem(KEY8)) {
             window.location.href = 'hokkaido.html';
         }
 
@@ -455,7 +455,7 @@ $(function () {
             window.location.href = 'marker.html';
         }
 
-        else if (toHiragana($keyword) === 'さいかい') {
+        else if (toHiragana($keyword) === 'さいかい'&& localStorage.getItem(KEY8)) {
             window.location.href = 'saikai.html';
         }
 
@@ -545,7 +545,7 @@ $(function () {
             window.location.href = 'newmoon.html';
         }
 
-        else if ($keyword.toUpperCase() === 'ECLIPSE' && $('.q5').hasClass('fullmoon') && $('.q5').hasClass('eclipse')) {
+        else if ($keyword.toUpperCase() === 'ECLIPSE' && $('.q5').hasClass('fullmoon') && $('.q5').hasClass('eclipse')&& localStorage.getItem(KEY8)) {
             window.location.href = 'eclipse.html';
         }
 
@@ -564,7 +564,7 @@ $(function () {
             window.location.href = 'tsukimi.html';
         }
 
-        else if ($keyword === 'つづみ') {
+        else if ($keyword === 'つづみ'&& localStorage.getItem(KEY8)) {
             window.location.href = 'tsudumi.html';
         }
 
@@ -607,7 +607,7 @@ $(function () {
             window.location.href = 'chair.html';
         }
 
-        else if ($keyword === 'ARMCHAIR') {
+        else if ($keyword === 'ARMCHAIR'&& localStorage.getItem(KEY8)) {
             window.location.href = 'armchair.html';
         }
 
@@ -627,7 +627,7 @@ $(function () {
             window.location.href = 'himura.html';
         }
 
-        else if ($keyword === '金見') {
+        else if ($keyword === '金見'&& localStorage.getItem(KEY8)) {
             window.location.href = 'kanami.html';
         }
 
@@ -691,7 +691,7 @@ $(function () {
             window.location.href = 'discover.html';
         }
 
-        else if ($keyword === 'DECIPHER') {
+        else if ($keyword === 'DECIPHER'&& localStorage.getItem(KEY8)) {
             window.location.href = 'decipher.html';
         }
 
