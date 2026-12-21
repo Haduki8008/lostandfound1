@@ -347,12 +347,12 @@ $(function () {
     });
 });
 
-$(function () {
-    $('.finalanswer button').click(function () {
-        window.location.href = 'void.html';
-        alert("解答を送信しました。チャットを終了します。");
-    });
-});
+// $(function () {
+//     $('.finalanswer button').click(function () {
+//         window.location.href = 'void.html';
+//         alert("解答を送信しました。チャットを終了します。");
+//     });
+// });
 
 
 $(function () {
