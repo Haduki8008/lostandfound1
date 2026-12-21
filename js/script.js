@@ -1282,4 +1282,30 @@ $(function () {
     })
 });
 
+$(function () {
+    $(".finalanswer button").click(function () {
+        const answer = $(".finalanswer input").val();
+        $(".postautoscroll .text1").eq(0).text(answer);
+        $(".finalanswer").fadeOut(200);
+        setTimeout(function () {
+            $(".postautoscroll").eq(0).addClass("is-show");
+        }, 500);
+
+        setTimeout(function () {
+            $(".postautoscroll").eq(1).addClass("is-show");
+        }, 3000);
+
+        setTimeout(function () {
+            $(".postautoscroll").eq(2).addClass("is-show");
+        }, 5500);
+
+        setTimeout(function () {
+            window.location.href = 'void.html';
+            localStorage.clear();
+            alert("遊んでいただきありがとうございました。チャットを終了します。");
+        }, 8000);
+
+    });
+});
+
 
