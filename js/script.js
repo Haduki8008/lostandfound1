@@ -86,6 +86,14 @@ $(function () {
             $(".result .none").fadeOut(0);
         }
 
+            else if ($keyword == '旧ブログ') {
+            $(".result a").attr('href', 'archived.html');
+            $(".result a p").text('サルベージ記事');
+
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
         else if ($keyword == 'かなみ') {
             $(".result a").attr('href', 'k-profile.html');
             $(".result a p").text('かなみ｜プロフィール');
@@ -122,13 +130,6 @@ $(function () {
             $(".result a").fadeIn(0);
             $(".result .none").fadeOut(0);
         }
-
-        // else if ($keyword == 'どうしよう、ここ') {
-        //     $(".result a").attr('href', 'mail-re.html');
-        //     $(".result a p").text('返信履歴');
-        //     $(".result a").fadeIn(0);
-        //     $(".result .none").fadeOut(0);
-        // }
 
         else if ($keyword == 'コンテスト結果に関するご相談') {
             $(".result a").attr('href', 'mail-bell.html');
