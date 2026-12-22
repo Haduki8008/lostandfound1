@@ -2092,15 +2092,17 @@ li .name::after {
 
 .K {
     background-color: #333333;
-    height: auto;
     color: #FFFFFF;
     font-size: 24px;
     font-family: "Yu Mincho", serif;
     font-weight: 700;
     height: 40px;
     width: 40px;
-    padding: 7px;
-    margin: 0 auto 10px auto;
+    margin: 0 auto 5px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 1;
 }
 
 .U {
@@ -2112,7 +2114,22 @@ li .name::after {
     left: -50px;
 }
 
+.etc {
+    height: 50px;
+    width: 90%;
+    background-color: #555555;
+    color: #FFFFFF;
+    margin: 20px auto;
+    border-radius: 15px;
+    display: none;
+}
 
+.etc p {
+    display: block;
+    margin: auto;
+    line-height: 50px;
+    text-align: center;
+}
 
 /* ここから隠しページ */
 
