@@ -12,7 +12,7 @@ $(function () {
     $(".category li.P").click(function () {
         $(".diary.puzzle").fadeIn(500);
         $(".diary.blog").fadeOut(500);
-        $(".diary.etc").fadeOut(500);
+        $(".etc").fadeOut(500);
         $(".pointer1").css("background-color", "#555555");
         $(".pointer2").css("background-color", "#153db4");
         $(".pointer3").css("background-color", "#555555");
@@ -24,7 +24,7 @@ $(function () {
     $(".category li.B").click(function () {
         $(".diary.puzzle").fadeOut(500);
         $(".diary.blog").fadeIn(500);
-        $(".diary.etc").fadeOut(500);
+        $(".etc").fadeOut(500);
         $(".pointer1").css("background-color", "#555555");
         $(".pointer2").css("background-color", "#555555");
         $(".pointer3").css("background-color", "#990099");
@@ -36,7 +36,7 @@ $(function () {
     $(".category li.E").click(function () {
         $(".diary.puzzle").fadeOut(500);
         $(".diary.blog").fadeOut(500);
-        $(".diary.etc").fadeIn(500);
+        $(".etc").fadeIn(500);
         $(".pointer1").css("background-color", "#555555");
         $(".pointer2").css("background-color", "#555555");
         $(".pointer3").css("background-color", "#555555");
