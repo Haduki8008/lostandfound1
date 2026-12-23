@@ -2114,7 +2114,7 @@ li .name::after {
     left: -50px;
 }
 
-.etc {
+.etc-empty {
     height: 50px;
     width: 90%;
     background-color: #555555;
@@ -2124,7 +2124,7 @@ li .name::after {
     display: none;
 }
 
-.etc p {
+.etc-empty p {
     display: block;
     margin: auto;
     line-height: 50px;
