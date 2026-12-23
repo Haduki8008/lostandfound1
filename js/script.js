@@ -64,6 +64,478 @@ $(function () {
     });
 });
 
+// いいねボタン（作らなきゃよかった）
+
+const INT1 = "pushed_1";
+if (localStorage.getItem(INT1) === null) {
+    localStorage.setItem(INT1, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateText1() {
+    if (localStorage.getItem(INT1) === "true") {
+        $(".int1").text("面白い！");
+        $(".incount1").text("5");
+        $(".indexcount1").text("Comment:5　Good!:5");
+    } else {
+        $(".int1").text("面白い？");
+        $(".incount1").text("4");
+        $(".indexcount1").text("Comment:5　Good!:4");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateText1();
+
+    // クリックした時に状態を反転させて反映
+    $(".int1").click(function () {
+        if (localStorage.getItem(INT1) === "false") {
+            localStorage.setItem(INT1, "true");
+        } else {
+            localStorage.setItem(INT1, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateText1();
+    });
+});
+
+// 2
+
+const INT2 = "pushed_2";
+if (localStorage.getItem(INT2) === null) {
+    localStorage.setItem(INT2, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateText2() {
+    if (localStorage.getItem(INT2) === "true") {
+        $(".int2").text("面白い！");
+        $(".incount2").text("5");
+        $(".indexcount2").text("Comment:5　Good!:5");
+    } else {
+        $(".int2").text("面白い？");
+        $(".incount2").text("4");
+        $(".indexcount2").text("Comment:5　Good!:4");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateText2();
+
+    // クリックした時に状態を反転させて反映
+    $(".int2").click(function () {
+        if (localStorage.getItem(INT2) === "false") {
+            localStorage.setItem(INT2, "true");
+        } else {
+            localStorage.setItem(INT2, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateText2();
+    });
+});
+
+// 3
+
+const INT3 = "pushed_3";
+if (localStorage.getItem(INT3) === null) {
+    localStorage.setItem(INT3, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateText3() {
+    if (localStorage.getItem(INT3) === "true") {
+        $(".int3").text("面白い！");
+        $(".incount3").text("6");
+        $(".indexcount3").text("Comment:4　Good!:6");
+    } else {
+        $(".int3").text("面白い？");
+        $(".incount3").text("5");
+        $(".indexcount3").text("Comment:4　Good!:5");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateText3();
+
+    // クリックした時に状態を反転させて反映
+    $(".int3").click(function () {
+        if (localStorage.getItem(INT3) === "false") {
+            localStorage.setItem(INT3, "true");
+        } else {
+            localStorage.setItem(INT3, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateText3();
+    });
+});
+
+// 4
+
+const INT4 = "pushed_4";
+if (localStorage.getItem(INT4) === null) {
+    localStorage.setItem(INT4, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateText4() {
+    if (localStorage.getItem(INT4) === "true") {
+        $(".int4").text("面白い！");
+        $(".incount4").text("6");
+        $(".indexcount4").text("Comment:4　Good!:6");
+    } else {
+        $(".int4").text("面白い？");
+        $(".incount4").text("5");
+        $(".indexcount4").text("Comment:4　Good!:5");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateText4();
+
+    // クリックした時に状態を反転させて反映
+    $(".int4").click(function () {
+        if (localStorage.getItem(INT4) === "false") {
+            localStorage.setItem(INT4, "true");
+        } else {
+            localStorage.setItem(INT4, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateText4();
+    });
+});
+
+// 5
+
+const INT5 = "pushed_5";
+if (localStorage.getItem(INT5) === null) {
+    localStorage.setItem(INT5, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateText5() {
+    if (localStorage.getItem(INT5) === "true") {
+        $(".int5").text("面白い！");
+        $(".incount5").text("6");
+        $(".indexcount5").text("Comment:3　Good!:6");
+    } else {
+        $(".int5").text("面白い？");
+        $(".incount5").text("5");
+        $(".indexcount5").text("Comment:3　Good!:5");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateText5();
+
+    // クリックした時に状態を反転させて反映
+    $(".int5").click(function () {
+        if (localStorage.getItem(INT5) === "false") {
+            localStorage.setItem(INT5, "true");
+        } else {
+            localStorage.setItem(INT5, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateText5();
+    });
+});
+
+// 6
+
+const INT6 = "pushed_6";
+if (localStorage.getItem(INT6) === null) {
+    localStorage.setItem(INT6, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateText6() {
+    if (localStorage.getItem(INT6) === "true") {
+        $(".int6").text("面白い！");
+        $(".incount6").text("6");
+        $(".indexcount6").text("Comment:4　Good!:6");
+    } else {
+        $(".int6").text("面白い？");
+        $(".incount6").text("5");
+        $(".indexcount6").text("Comment:4　Good!:5");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateText6();
+
+    // クリックした時に状態を反転させて反映
+    $(".int6").click(function () {
+        if (localStorage.getItem(INT6) === "false") {
+            localStorage.setItem(INT6, "true");
+        } else {
+            localStorage.setItem(INT6, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateText6();
+    });
+});
+
+// 7
+
+const INT7 = "pushed_7";
+if (localStorage.getItem(INT7) === null) {
+    localStorage.setItem(INT7, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateText7() {
+    if (localStorage.getItem(INT7) === "true") {
+        $(".int7").text("面白い！");
+        $(".incount7").text("6");
+        $(".indexcount7").text("Comment:6　Good!:6");
+    } else {
+        $(".int7").text("面白い？");
+        $(".incount7").text("5");
+        $(".indexcount7").text("Comment:6　Good!:5");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateText7();
+
+    // クリックした時に状態を反転させて反映
+    $(".int7").click(function () {
+        if (localStorage.getItem(INT7) === "false") {
+            localStorage.setItem(INT7, "true");
+        } else {
+            localStorage.setItem(INT7, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateText7();
+    });
+});
+
+// 8
+
+const INT8 = "pushed_8";
+if (localStorage.getItem(INT8) === null) {
+    localStorage.setItem(INT8, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateText8() {
+    if (localStorage.getItem(INT8) === "true") {
+        $(".int8").text("面白い！");
+        $(".incount8").text("5");
+        $(".indexcount8").text("Comment:3　Good!:5");
+    } else {
+        $(".int8").text("面白い？");
+        $(".incount8").text("4");
+        $(".indexcount8").text("Comment:3　Good!:4");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateText8();
+
+    // クリックした時に状態を反転させて反映
+    $(".int8").click(function () {
+        if (localStorage.getItem(INT8) === "false") {
+            localStorage.setItem(INT8, "true");
+        } else {
+            localStorage.setItem(INT8, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateText8();
+    });
+});
+
+// 9
+
+const INT9 = "pushed_9";
+if (localStorage.getItem(INT9) === null) {
+    localStorage.setItem(INT9, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateText9() {
+    if (localStorage.getItem(INT9) === "true") {
+        $(".int9").text("面白い！");
+        $(".incount9").text("1");
+        $(".indexcount9").text("Comment:1　Good!:2");
+    } else {
+        $(".int9").text("面白い？");
+        $(".incount9").text("1");
+        $(".indexcount9").text("Comment:1　Good!:1");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateText9();
+
+    // クリックした時に状態を反転させて反映
+    $(".int9").click(function () {
+        if (localStorage.getItem(INT9) === "false") {
+            localStorage.setItem(INT9, "true");
+        } else {
+            localStorage.setItem(INT9, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateText9();
+    });
+});
+
+const INTB1 = "pushed_b1";
+if (localStorage.getItem(INTB1) === null) {
+    localStorage.setItem(INTB1, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateTextb1() {
+    if (localStorage.getItem(INTB1) === "true") {
+        $(".intb1").text("面白い！");
+        $(".incountb1").text("6");
+        $(".indexcountb1").text("Comment:4　Good!:6");
+    } else {
+        $(".intb1").text("面白い？");
+        $(".incountb1").text("5");
+        $(".indexcountb1").text("Comment:4　Good!:5");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateTextb1();
+
+    // クリックした時に状態を反転させて反映
+    $(".intb1").click(function () {
+        if (localStorage.getItem(INTB1) === "false") {
+            localStorage.setItem(INTB1, "true");
+        } else {
+            localStorage.setItem(INTB1, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateTextb1();
+    });
+});
+
+const INTB2 = "pushed_b2";
+if (localStorage.getItem(INTB2) === null) {
+    localStorage.setItem(INTB2, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateTextb2() {
+    if (localStorage.getItem(INTB2) === "true") {
+        $(".intb2").text("面白い！");
+        $(".incountb2").text("6");
+        $(".indexcountb2").text("Comment:4　Good!:6");
+    } else {
+        $(".intb2").text("面白い？");
+        $(".incountb2").text("5");
+        $(".indexcountb2").text("Comment:4　Good!:5");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateTextb2();
+
+    // クリックした時に状態を反転させて反映
+    $(".intb2").click(function () {
+        if (localStorage.getItem(INTB2) === "false") {
+            localStorage.setItem(INTB2, "true");
+        } else {
+            localStorage.setItem(INTB2, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateTextb2();
+    });
+});
+
+const INTB3 = "pushed_b3";
+if (localStorage.getItem(INTB3) === null) {
+    localStorage.setItem(INTB3, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateTextb3() {
+    if (localStorage.getItem(INTB3) === "true") {
+        $(".intb3").text("面白い！");
+        $(".incountb3").text("6");
+        $(".indexcountb3").text("Comment:4　Good!:6");
+    } else {
+        $(".intb3").text("面白い？");
+        $(".incountb3").text("5");
+        $(".indexcountb3").text("Comment:4　Good!:5");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateTextb3();
+
+    // クリックした時に状態を反転させて反映
+    $(".intb3").click(function () {
+        if (localStorage.getItem(INTB3) === "false") {
+            localStorage.setItem(INTB3, "true");
+        } else {
+            localStorage.setItem(INTB3, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateTextb3();
+    });
+});
+
+const INTE1 = "pushed_e1";
+if (localStorage.getItem(INTE1) === null) {
+    localStorage.setItem(INTE1, "false");
+}
+
+// 状態に合わせてテキストを更新する関数
+function updateTexte1() {
+    if (localStorage.getItem(INTE1) === "true") {
+        $(".inte1").text("面白い！");
+        $(".incounte1").text("1");
+        $(".indexcounte1").text("Comment:0　Good!:1");
+    } else {
+        $(".inte1").text("面白い？");
+        $(".incounte1").text("0");
+        $(".indexcounte1").text("Comment:0　Good!:1");
+    }
+}
+
+$(function () {
+    // 現在の状態を反映
+    updateTexte1();
+
+    // クリックした時に状態を反転させて反映
+    $(".inte1").click(function () {
+        if (localStorage.getItem(INTE1) === "false") {
+            localStorage.setItem(INTE1, "true");
+        } else {
+            localStorage.setItem(INTE1, "false");
+        }
+
+        // 書き換えた値をもとにテキストを更新
+        updateTexte1();
+    });
+});
 
 // // 値が変更されたときに処理を実行
 // $(".search-input").on('change', function () {
