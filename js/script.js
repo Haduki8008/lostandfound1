@@ -868,8 +868,12 @@ $(function () {
             window.location.href = 'hawaii.html';
         }
 
-        else {
+                    else if ($keyword === 'ハワイ'&& !localStorage.getItem(KEY8)) {
             alert("答えが違います");
+        }
+
+        else {
+            alert("どこかの駅を見落としていませんか？");
         }
 
     });
@@ -886,6 +890,10 @@ $(function () {
 
         else if ($keyword === 'PROOF'&& localStorage.getItem(KEY8)) {
             window.location.href = 'proof.html';
+        }
+
+            else if ($keyword === 'PROOF'&& !localStorage.getItem(KEY8)) {
+            alert("ここは出雲大社です");
         }
 
         else {
@@ -906,6 +914,10 @@ $(function () {
 
         else if ($keyword === '北海道'&& localStorage.getItem(KEY8)) {
             window.location.href = 'hokkaido.html';
+        }
+
+            else if ($keyword === '北海道'&& !localStorage.getItem(KEY8)) {
+            alert("その駅はもうありません");
         }
 
         else {
@@ -933,6 +945,10 @@ $(function () {
             window.location.href = 'saikai.html';
         }
 
+                    else if (toHiragana($keyword) === 'さいかい'&& !localStorage.getItem(KEY8)) {
+            alert("カレンダーを確認しましょう");
+        }
+
         else {
             alert("答えが違います");
         }
@@ -954,6 +970,10 @@ $(function () {
 
         else if ($keyword === 'つづみ'&& localStorage.getItem(KEY8)) {
             window.location.href = 'tsudumi.html';
+        }
+
+            else if ($keyword === 'つづみ'&& !localStorage.getItem(KEY8)) {
+            alert("10月は「かんなづき」です");
         }
 
         else {
@@ -995,8 +1015,8 @@ $(function () {
             window.location.href = 'chair.html';
         }
 
-        else if ($keyword === 'ARMCHAIR'&& localStorage.getItem(KEY8)) {
-            window.location.href = 'armchair.html';
+        else if ($keyword === 'ARMCHAIR'&& !localStorage.getItem(KEY8)) {
+            alert("その答えはまだ早い");
         }
 
         else {
@@ -1017,6 +1037,10 @@ $(function () {
 
         else if ($keyword === '金見'&& localStorage.getItem(KEY8)) {
             window.location.href = 'kanami.html';
+        }
+
+            else if ($keyword === '金見'&& !localStorage.getItem(KEY8)) {
+            alert('誰ですか？');
         }
 
         else if ($keyword === '桐嶋') {
@@ -1081,6 +1105,10 @@ $(function () {
 
         else if ($keyword === 'DECIPHER'&& localStorage.getItem(KEY8)) {
             window.location.href = 'decipher.html';
+        }
+
+                    else if ($keyword === 'DECIPHER'&& !localStorage.getItem(KEY8)) {
+            alert("今までの答えをよく見ましょう");
         }
 
         else {
