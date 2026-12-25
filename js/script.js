@@ -1169,7 +1169,7 @@ const KEY1 = "visited_1";
 // }
 
 window.addEventListener("DOMContentLoaded", () => {
-    const isCheckpoint = window.location.pathname.endsWith("/index.html");
+    const isCheckpoint = window.location.pathname.endsWith("/lostandnotfound1/");
 
     if (isCheckpoint && !localStorage.getItem(KEY1)) {
         localStorage.setItem(KEY1, "true");
