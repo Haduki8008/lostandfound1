@@ -75,8 +75,18 @@ $(function () {
             window.location.href = 'newmoon.html';
         }
 
-        else if ($keyword.toUpperCase() === 'ECLIPSE' && $('.q5').hasClass('fullmoon') && $('.q5').hasClass('eclipse')) {
+        else if ($keyword.toUpperCase() === 'ECLIPSE' && $('.q5').hasClass('fullmoon') && $('.q5').hasClass('eclipse')&& localStorage.getItem(KEY8)) {
             window.location.href = 'eclipse.html';
+        }
+
+                   else if ($keyword.toUpperCase() === 'NEWMOON') {
+            alert("問題と答えが一致しません");
+        }
+                    else if ($keyword.toUpperCase() === 'ECLIPSE'&& localStorage.getItem(KEY8)) {
+            alert("問題と答えが一致しません");
+        }
+                                            else if ($keyword.toUpperCase() === 'ECLIPSE'&& !localStorage.getItem(KEY8)) {
+            alert("もっと単純に考えましょう");
         }
 
         else {
