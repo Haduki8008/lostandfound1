@@ -567,6 +567,15 @@ $(function () {
             $(".result .none").fadeOut(0);
         }
 
+                 else if ($keyword == '百年教室からの脱出') {
+            $(".result a").attr('href', 'poster.html');
+            $(".result a p").text('サルベージ記事');
+
+            $(".result a").fadeIn(0);
+            $(".result .none").fadeOut(0);
+        }
+
+
         else if ($keyword == 'かなみ') {
             $(".result a").attr('href', 'k-profile.html');
             $(".result a p").text('かなみ｜プロフィール');
@@ -1495,6 +1504,19 @@ $(function () {
     top: 0,
     behavior: "smooth",
   });
+        $(".chatbox .thread1").fadeOut(500);
+        $(".chatbox .thread2").fadeOut(500);
+        $(".chatbox .thread3").fadeOut(500);
+        $(".chatbox .thread4").fadeOut(500);
+        $(".chatbox .thread5").fadeOut(500);
+        $(".chatbox .thread6").fadeOut(500);
+        $(".chatbox .thread7").fadeOut(500);
+        $(".chatbox .thread8").fadeOut(500);
+        $(".chatbox .thread9").fadeOut(500);
+        $(".chatbox .thread10").fadeOut(500);
+        $(".chatbox .threadA").fadeIn(500);
+        $(".select").css("background-color", "#333333");
+        $(".select:nth-child(11)").css("background-color", "#0088FF");
     })
 });
 
